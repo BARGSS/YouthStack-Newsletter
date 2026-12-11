@@ -3,7 +3,7 @@
 Needs env DISCORD_WEBHOOK_URL (a repository secret). Exits 0 quietly if it is missing."""
 import json, os, sys, urllib.request
 
-SITE = "https://bargss.github.io/YouthStack-Newsletter"
+SITE = "https://youthstack.net"
 url = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
 if not url:
     print("DISCORD_WEBHOOK_URL is not set, skipping the Discord post.")

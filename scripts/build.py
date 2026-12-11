@@ -10,7 +10,7 @@ Never deletes any file.
 import json, glob, os, html, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://bargss.github.io/YouthStack-Newsletter"
+SITE = "https://youthstack.net"
 e = lambda x: html.escape(str(x), quote=True)
 
 
