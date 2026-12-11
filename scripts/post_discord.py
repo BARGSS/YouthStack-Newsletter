@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+"""Post a new issue to Discord through a webhook. Usage: post_discord.py data/issues/NN.json
+Needs env DISCORD_WEBHOOK_URL (a repository secret). Exits 0 quietly if it is missing."""
+import json, os, sys, urllib.request
+
+SITE = "https://bargss.github.io/YouthStack-Newsletter"
+url = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
+if not url:
+    print("DISCORD_WEBHOOK_URL is not set, skipping the Discord post.")
+    sys.exit(0)
+
+d = json.load(open(sys.argv[1], encoding="utf-8"))
+nn = f"{int(d['number']):02d}"
+cut = lambda s, n: s if len(s) <= n else s[: n - 3].rstrip() + "..."
+payload = {
+    "username": "YouthStack Weekly",
+    "allowed_mentions": {"parse": []},
+    "content": f"**New issue of YouthStack Weekly.** {cut(d['lede'], 300)}",
+    "embeds": [{
+        "title": f"Open issue {nn}",
+        "url": f"{SITE}/issues/{nn}/",
+        "description": "A short read for people who build things. Works on phone and desktop, no account needed.",
+        "color": 3823605,
+        "image": {"url": f"{SITE}/assets/banner-generic.png"},
+        "fields": [
+            {"name": "Market watch", "value": cut(d["headline"]["title"], 1000), "inline": True},
+            {"name": "Free resource", "value": cut(d["resource"]["title"], 1000), "inline": True},
+            {"name": "Invention", "value": cut(d["invention"]["title"], 1000), "inline": True},
+            {"name": "This week's move", "value": cut(d["move"][0], 1000), "inline": False},
+        ],
+        "footer": {"text": "Prepared with AI and published without human review. Sources are linked, check them yourself."},
+    }],
+}
+req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers={"Content-Type": "application/json", "User-Agent": "YouthStackWeekly/1.0"})
+with urllib.request.urlopen(req, timeout=30) as r:
+    print("Discord answered", r.status)

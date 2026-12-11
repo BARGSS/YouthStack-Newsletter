@@ -1,0 +1,22 @@
+name: Post new issue to Discord
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/issues/*.json"
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for GitHub Pages
+        run: sleep 120
+      - name: Post each newly added issue
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          for f in $(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'data/issues/*.json'); do
+            python3 scripts/post_discord.py "$f"
+          done

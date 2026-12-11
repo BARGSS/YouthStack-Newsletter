@@ -1,3 +1,8 @@
 # YouthStack Weekly
 
-Issue 01 of the YouthStack newsletter. Open index.html in a browser, or the published page.
+A newsletter issue every three days. Each issue is a page under `issues/NN/`, the archive is the root page. Nothing is ever deleted.
+
+- `data/queue/`: items collected one per day (resource, invention, market) with their sources.
+- `data/issues/NN.json`: the assembled issue. `scripts/build.py` turns it into `issues/NN/index.html` and rebuilds the archive.
+- `.github/workflows/post-discord.yml`: when a new `data/issues/NN.json` appears, posts the issue to Discord through the `DISCORD_WEBHOOK_URL` repository secret.
+- `data/used/`: queue items already published.

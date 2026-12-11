@@ -1,0 +1,157 @@
+#!/usr/bin/env python3
+"""Build YouthStack Weekly pages from data/issues/*.json.
+
+Usage: python3 scripts/build.py
+- Renders issues/NN/index.html for every data/issues/NN.json that has no page yet
+  (issue 01 is a hand made page and is never overwritten).
+- Rebuilds the archive page index.html at the repo root.
+Never deletes any file.
+"""
+import json, glob, os, html, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = "https://bargss.github.io/YouthStack-Newsletter"
+e = lambda x: html.escape(str(x), quote=True)
+
+
+def css():
+    return open(os.path.join(ROOT, "assets", "base.css"), encoding="utf-8").read()
+
+
+EXTRA_CSS = """
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.stat-row .stat b{font-size:clamp(1.6rem,4vw,2.3rem)}
+.srcs{font-size:14px;color:var(--muted);margin-top:12px}
+.srcs a{margin-right:10px}
+.arch{display:grid;gap:14px}
+.arch a.row{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.arch a.row:hover{border-color:var(--accent)}
+.arch .meta{font-size:13px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+.arch .t{font-family:var(--font-display);font-weight:700;font-size:1.3rem;margin:4px 0}
+@media (max-width:860px){.stat-row{grid-template-columns:1fr}}
+"""
+
+HEAD = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:type" content="article">
+<meta property="og:image" content="{img}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D1330">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+{css}
+{extra}
+</style>
+</head>
+<body>
+"""
+
+
+def links(srcs):
+    return '<p class="srcs">Sources: ' + " ".join(
+        f'<a href="{e(s["url"])}" target="_blank" rel="noopener">{e(s["name"])}</a>' for s in srcs
+    ) + "</p>"
+
+
+def stats(items):
+    if not items:
+        return ""
+    return '<div class="stat-row">' + "".join(
+        f'<div class="stat"><b>{e(i["big"])}</b><span>{e(i["label"])}</span></div>' for i in items
+    ) + "</div>"
+
+
+def render_issue(d):
+    n = int(d["number"])
+    nn = f"{n:02d}"
+    h, r, inv = d["headline"], d["resource"], d["invention"]
+    title = f"YouthStack Weekly issue {nn}"
+    out = HEAD.format(title=e(title), desc=e(d["lede"]), img=f"{SITE}/assets/banner-generic.png",
+                      css=css(), extra=EXTRA_CSS)
+    out += f"""<header class="mast"><div class="wrap">
+  <div class="topbar"><span><b>YouthStack</b> · Issue {nn} · {e(d["date_label"])}</span><a href="../../" style="color:#B9C2EA">All issues</a></div>
+  <h1>YouthStack<br><span>Weekly</span></h1>
+  <p class="lede">{e(d["lede"])}</p>
+  <nav class="nav" aria-label="Sections"><a href="#market">Market watch</a><a href="#resource">Free resource</a><a href="#invention">Invention</a><a href="#move">This week's move</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="brief">
+    <div><b>Market watch</b><span>{e(h["title"])}</span></div>
+    <div><b>Free resource</b><span>{e(r["title"])}</span></div>
+    <div><b>Invention</b><span>{e(inv["title"])}</span></div>
+  </div>
+  <section id="market"><div class="sec-head"><span class="n">01</span><h2>{e(h["title"])}</h2></div>
+    <div class="panel"><p>{e(h["summary"])}</p>{stats(h.get("stats", []))}
+    <p class="note"><b>Our reading.</b> {e(h["takeaway"])}</p>{links(h["sources"])}</div></section>
+  <section id="resource"><div class="sec-head"><span class="n">02</span><h2>{e(r["title"])}</h2></div>
+    <article class="card"><span class="tag">{e(r["tag"])}</span><p>{e(r["summary"])}</p>
+    <ul class="facts">{"".join(f'<li><span>{e(f["k"])}</span><span>{e(f["v"])}</span></li>' for f in r["facts"])}</ul>
+    <p class="fit maybe">{e(r["age"])}</p>
+    <a class="go" href="{e(r["url"])}" target="_blank" rel="noopener">{e(r["cta"])}</a></article></section>
+  <section id="invention"><div class="sec-head"><span class="n">03</span><h2>{e(inv["title"])}</h2></div>
+    <div class="panel"><p>{e(inv["summary"])}</p>{stats(inv.get("stats", []))}
+    <p class="note"><b>Our reading.</b> {e(inv["takeaway"])}</p>{links(inv["sources"])}</div></section>
+  <section id="move"><div class="challenge"><div><h2>This week's move</h2>
+    <p>Reading is the easy part. Do one small step and tell the server what you did.</p></div>
+    <ol class="steps">{"".join(f'<li><b>Step {i+1}</b><span>{e(s)}</span></li>' for i, s in enumerate(d["move"]))}</ol></div></section>
+  <section><div class="sources"><b>How this issue was made</b>
+    <p style="margin-top:8px">This issue was prepared and published automatically with the help of AI, with no human review before it went out. Every fact links to a source. Please open the links and check them yourself. Nothing here is financial or medical advice.</p></div></section>
+</main>
+<footer><div class="wrap"><a href="../../">All issues</a> · YouthStack Weekly, issue {nn}</div></footer>
+</body></html>
+"""
+    return out
+
+
+def render_archive(issues):
+    rows = "".join(
+        f'<a class="row" href="{e(i["href"])}"><span class="meta">Issue {e(i["nn"])} · {e(i["date_label"])}</span>'
+        f'<div class="t">{e(i["headline"])}</div><span class="small">{e(i["lede"])}</span></a>'
+        for i in issues
+    )
+    out = HEAD.format(title="YouthStack Weekly archive", desc="All issues of YouthStack Weekly.",
+                      img=f"{SITE}/assets/banner-generic.png", css=css(), extra=EXTRA_CSS)
+    out += f"""<header class="mast"><div class="wrap"><div class="topbar"><span><b>YouthStack</b> · Archive</span></div>
+<h1>YouthStack<br><span>Weekly</span></h1><p class="lede">Every issue, newest first. Nothing is ever removed.</p></div></header>
+<main class="wrap"><section><div class="arch">{rows}</div></section></main>
+<footer><div class="wrap">New issue every three days. Prepared with the help of AI, sources linked in each issue.</div></footer>
+</body></html>
+"""
+    return out
+
+
+def main():
+    entries = [{
+        "nn": "01", "date_label": "11 December 2026", "href": "issues/01/",
+        "headline": "Free tools, a needle free glucose patch and the Cal AI story",
+        "lede": "Startup School, Hack Club, GitHub Student Pack, Biolinq Shine and Cal AI.",
+    }]
+    for p in sorted(glob.glob(os.path.join(ROOT, "data", "issues", "*.json"))):
+        d = json.load(open(p, encoding="utf-8"))
+        nn = f"{int(d['number']):02d}"
+        if nn == "01":
+            continue
+        outdir = os.path.join(ROOT, "issues", nn)
+        outfile = os.path.join(outdir, "index.html")
+        if not os.path.exists(outfile):
+            os.makedirs(outdir, exist_ok=True)
+            open(outfile, "w", encoding="utf-8").write(render_issue(d))
+            print("built", outfile)
+        entries.append({"nn": nn, "date_label": d["date_label"], "href": f"issues/{nn}/",
+                        "headline": d["headline"]["title"], "lede": d["lede"]})
+    entries.sort(key=lambda x: x["nn"], reverse=True)
+    open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(render_archive(entries))
+    print("archive rebuilt with", len(entries), "issues")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
