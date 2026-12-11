@@ -70,15 +70,18 @@ def stats(items):
     ) + "</div>"
 
 
-def render_issue(d):
+def render_issue(d, draft=False):
     n = int(d["number"])
     nn = f"{n:02d}"
     h, r, inv = d["headline"], d["resource"], d["invention"]
     title = f"YouthStack Weekly issue {nn}"
     out = HEAD.format(title=e(title), desc=e(d["lede"]), img=f"{SITE}/assets/banner-generic.png",
                       css=css(), extra=EXTRA_CSS)
+    if draft:
+        out = out.replace("<head>", '<head>\n<meta name="robots" content="noindex,nofollow">', 1)
+    badge = '<span class="pill draft">Draft for approval</span>' if draft else '<a href="../../" style="color:#B9C2EA">All issues</a>'
     out += f"""<header class="mast"><div class="wrap">
-  <div class="topbar"><span><b>YouthStack</b> · Issue {nn} · {e(d["date_label"])}</span><a href="../../" style="color:#B9C2EA">All issues</a></div>
+  <div class="topbar"><span><b>YouthStack</b> · Issue {nn} · {e(d["date_label"])}</span>{badge}</div>
   <h1>YouthStack<br><span>Weekly</span></h1>
   <p class="lede">{e(d["lede"])}</p>
   <nav class="nav" aria-label="Sections"><a href="#market">Market watch</a><a href="#resource">Free resource</a><a href="#invention">Invention</a><a href="#move">This week's move</a></nav>
@@ -148,6 +151,13 @@ def main():
             print("built", outfile)
         entries.append({"nn": nn, "date_label": d["date_label"], "href": f"issues/{nn}/",
                         "headline": d["headline"]["title"], "lede": d["lede"]})
+    for p in sorted(glob.glob(os.path.join(ROOT, "data", "drafts", "*.json"))):
+        d = json.load(open(p, encoding="utf-8"))
+        nn = f"{int(d['number']):02d}"
+        outdir = os.path.join(ROOT, "drafts", nn)
+        os.makedirs(outdir, exist_ok=True)
+        open(os.path.join(outdir, "index.html"), "w", encoding="utf-8").write(render_issue(d, draft=True))
+        print("built draft", outdir)
     entries.sort(key=lambda x: x["nn"], reverse=True)
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(render_archive(entries))
     print("archive rebuilt with", len(entries), "issues")
