@@ -1,0 +1,21 @@
+{
+  "type": "resource",
+  "date": "2026-12-12",
+  "tag": "Course",
+  "title": "Startup School by Y Combinator",
+  "summary": "A free online course on how to start a startup, from Y Combinator. It is self-paced over about 7 weeks at 1 to 2 hours a week, with lessons from YC partners and industry leaders, a weekly tool to track progress and a co-founder matching platform.",
+  "facts": [
+    {"k": "Cost", "v": "Free. The official page says it is completely free and needs only a device with internet access."},
+    {"k": "You get", "v": "Video lessons, a weekly progress tracker and access to YC co-founder matching."},
+    {"k": "Catch", "v": "Co-founder matching needs a profile that must be approved, which can take up to a week. Taking part is not required for a YC application and does not guarantee admission."}
+  ],
+  "age": "Age: no age limit is listed for the course. The YC Terms of Use say people under 13 cannot register on the site, so 13 is the minimum.",
+  "url": "https://www.startupschool.org/",
+  "cta": "Open Startup School",
+  "takeaway": "A solid free starting point if you want a structured path from idea to first users, but the course alone will not build the company for you.",
+  "sources": [
+    {"name": "Startup School (official)", "url": "https://www.startupschool.org/"},
+    {"name": "Startup School FAQ (official)", "url": "https://www.startupschool.org/faq"},
+    {"name": "Y Combinator legal terms", "url": "https://www.ycombinator.com/legal"}
+  ]
+}
