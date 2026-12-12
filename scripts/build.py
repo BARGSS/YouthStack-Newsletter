@@ -18,6 +18,8 @@ def css():
     return open(os.path.join(ROOT, "assets", "base.css"), encoding="utf-8").read()
 
 
+LOCK = '''<span class="lock"><svg viewBox="0 0 100 87" aria-hidden="true" style="height:1.9em;width:auto"><g fill="#F4B61A" stroke="#F4B61A" stroke-width="1.6" stroke-linejoin="round"><polygon points="6.7,19.2 49.4,4.9 93.3,19.2 93.3,25.6 49.4,39.1 6.7,25.6"/><polygon points="6.7,38.5 16,33.6 49.4,44.2 84,34.4 93.3,37.4 93.3,47.4 49.4,60.9 6.7,47.4"/><polygon points="6.7,57.7 14.1,54.9 49.4,66 84.6,55.8 93.3,59 93.3,66 49.4,81.4 6.7,66.7"/></g></svg><img src="/assets/wordmark-dark.png" alt="YouthStack" width="142" height="28"></span>'''
+
 EXTRA_CSS = """
 .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
 .stat-row .stat b{font-size:clamp(1.6rem,4vw,2.3rem)}
@@ -25,8 +27,8 @@ EXTRA_CSS = """
 .srcs a{margin-right:10px}
 .arch{display:grid;gap:14px}
 .arch a.row{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
-.arch a.row:hover{border-color:var(--accent)}
-.arch .meta{font-size:13px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+.arch a.row:hover{border-color:var(--accent-text)}
+.arch .meta{font-size:13px;font-weight:600;color:var(--accent-text);text-transform:uppercase;letter-spacing:.06em}
 .arch .t{font-family:var(--font-display);font-weight:700;font-size:1.3rem;margin:4px 0}
 @media (max-width:860px){.stat-row{grid-template-columns:1fr}}
 """
@@ -43,7 +45,8 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:type" content="article">
 <meta property="og:image" content="{img}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0D1330">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -79,9 +82,9 @@ def render_issue(d, draft=False):
                       css=css(), extra=EXTRA_CSS)
     if draft:
         out = out.replace("<head>", '<head>\n<meta name="robots" content="noindex,nofollow">', 1)
-    badge = '<span class="pill draft">Draft for approval</span>' if draft else '<a href="../../" style="color:#B9C2EA">All issues</a>'
+    badge = '<span class="pill draft">Draft for approval</span>' if draft else '<a href="../../" style="color:#B8B6AE">All issues</a>'
     out += f"""<header class="mast"><div class="wrap">
-  <div class="topbar"><span><b>YouthStack</b> · Issue {nn} · {e(d["date_label"])}</span>{badge}</div>
+  <div class="topbar"><span class="brand">{LOCK} · Issue {nn} · {e(d["date_label"])}</span>{badge}</div>
   <h1>YouthStack<br><span>Weekly</span></h1>
   <p class="lede">{e(d["lede"])}</p>
   <nav class="nav" aria-label="Sections"><a href="#market">Market watch</a><a href="#resource">Free resource</a><a href="#invention">Invention</a><a href="#move">This week's move</a></nav>
@@ -123,7 +126,7 @@ def render_archive(issues):
     )
     out = HEAD.format(title="YouthStack Weekly archive", desc="All issues of YouthStack Weekly.",
                       img=f"{SITE}/assets/banner-generic.png", css=css(), extra=EXTRA_CSS)
-    out += f"""<header class="mast"><div class="wrap"><div class="topbar"><span><b>YouthStack</b> · Archive</span></div>
+    out += f"""<header class="mast"><div class="wrap"><div class="topbar"><span class="brand">{LOCK} · Archive</span></div>
 <h1>YouthStack<br><span>Weekly</span></h1><p class="lede">Every issue, newest first. Nothing is ever removed.</p></div></header>
 <main class="wrap"><section><div class="arch">{rows}</div></section></main>
 <footer><div class="wrap">New issue every three days. Prepared with the help of AI, sources linked in each issue.</div></footer>

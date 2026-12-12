@@ -10,46 +10,49 @@
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://youthstack.net/assets/banner-generic.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0D1330">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* Layout idea: a stacked editorial page. Dark masthead, then layered cards that read like a stack of layers (the YouthStack idea). */
+/* YouthStack brand tokens v1.1: yellow is a fill, amber is for text on light, blue only for links. */
 :root{
-  --paper:#F3F5FB;
-  --card:#FFFFFF;
-  --ink:#0D1330;
-  --muted:#4F5878;
-  --line:#DCE0EE;
-  --accent:#3A57F5;
-  --accent-ink:#FFFFFF;
-  --signal:#FFD84A;
-  --signal-ink:#2A2200;
-  --mast:#0D1330;
-  --mast-ink:#F3F5FB;
+  --paper:#EBE8DD;
+  --card:#F6F4ED;
+  --ink:#0B0B0D;
+  --muted:#54524C;
+  --line:#D6D2C4;
+  --accent:#F4B61A;
+  --accent-ink:#0B0B0D;
+  --accent-text:#8A5A00;
+  --link:#2F4BE0;
+  --signal:#F4B61A;
+  --signal-ink:#0B0B0D;
+  --mast:#0B0B0D;
+  --mast-ink:#ECEAE3;
   --good:#12805C;
-  --warn:#9A5B00;
+  --warn:#8A5A00;
   --font-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
   --font-body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --paper:#0A0F24;--card:#121A3A;--ink:#EEF1FF;--muted:#A5AED0;--line:#27315C;
-    --accent:#8DA0FF;--accent-ink:#0A0F24;--signal:#FFD84A;--signal-ink:#2A2200;
-    --mast:#060A1A;--mast-ink:#EEF1FF;--good:#4FD1A1;--warn:#F0B35A;color-scheme:dark;
+    --paper:#0B0B0D;--card:#151518;--ink:#ECEAE3;--muted:#A4A4AB;--line:#2A2A2F;
+    --accent:#F4B61A;--accent-ink:#0B0B0D;--accent-text:#F4B61A;--link:#9DB0FF;
+    --mast:#050506;--mast-ink:#ECEAE3;--good:#4FD1A1;--warn:#F0B35A;color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --paper:#0A0F24;--card:#121A3A;--ink:#EEF1FF;--muted:#A5AED0;--line:#27315C;
-  --accent:#8DA0FF;--accent-ink:#0A0F24;--signal:#FFD84A;--signal-ink:#2A2200;
-  --mast:#060A1A;--mast-ink:#EEF1FF;--good:#4FD1A1;--warn:#F0B35A;color-scheme:dark;
+  --paper:#0B0B0D;--card:#151518;--ink:#ECEAE3;--muted:#A4A4AB;--line:#2A2A2F;
+  --accent:#F4B61A;--accent-ink:#0B0B0D;--accent-text:#F4B61A;--link:#9DB0FF;
+  --mast:#050506;--mast-ink:#ECEAE3;--good:#4FD1A1;--warn:#F0B35A;color-scheme:dark;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6}
-a{color:var(--accent);text-underline-offset:3px}
+a{color:var(--link);text-underline-offset:3px}
 a:focus-visible,button:focus-visible{outline:3px solid var(--signal);outline-offset:2px;border-radius:6px}
 h1,h2,h3{font-family:var(--font-display);line-height:1.08;margin:0;text-wrap:balance}
 p{margin:0}
@@ -57,16 +60,17 @@ p{margin:0}
 
 /* Masthead */
 .mast{background:var(--mast);color:var(--mast-ink);position:relative;overflow:hidden}
-.mast::before,.mast::after{content:"";position:absolute;left:50%;border:1px solid rgba(141,160,255,.28);border-radius:28px;transform:translateX(-50%) rotate(-4deg);pointer-events:none}
-.mast::before{width:860px;height:200px;bottom:-110px;background:rgba(58,87,245,.18)}
-.mast::after{width:760px;height:200px;bottom:-140px;background:rgba(255,216,74,.12);transform:translateX(-50%) rotate(3deg)}
+.mast::before,.mast::after{content:"";position:absolute;left:50%;border:1px solid rgba(244,182,26,.35);border-radius:28px;transform:translateX(-50%) rotate(-4deg);pointer-events:none}
+.mast::before{width:860px;height:200px;bottom:-110px;background:rgba(244,182,26,.10)}
+.mast::after{width:760px;height:200px;bottom:-140px;background:rgba(236,234,227,.05);transform:translateX(-50%) rotate(3deg)}
 .mast .wrap{position:relative;z-index:1;padding-top:22px;padding-bottom:56px}
-.topbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:#B9C2EA}
+.topbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:#B8B6AE}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:#B8B6AE}.lock{display:inline-flex;align-items:center;gap:.5em}.lock img{height:1.35em;width:auto}
 .pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.02em}
 .pill.draft{background:var(--signal);color:var(--signal-ink)}
 .mast h1{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:800;margin-top:44px;letter-spacing:-.02em}
 .mast h1 span{color:var(--signal)}
-.mast .lede{max-width:56ch;margin-top:18px;font-size:1.15rem;color:#D3D9F5}
+.mast .lede{max-width:56ch;margin-top:18px;font-size:1.15rem;color:#D6D4CC}
 .nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 .nav a{color:var(--mast-ink);text-decoration:none;border:1px solid rgba(255,255,255,.28);padding:7px 14px;border-radius:999px;font-size:15px}
 .nav a:hover{background:rgba(255,255,255,.1)}
@@ -79,7 +83,7 @@ section{padding:56px 0 8px}
 .sec-sub{color:var(--muted);max-width:62ch;margin:-8px 0 22px}
 
 .brief{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-34px;position:relative;z-index:2}
-.brief div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 10px 30px -18px rgba(13,19,48,.45)}
+.brief div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 10px 30px -18px rgba(11,11,13,.40)}
 .brief b{display:block;font-family:var(--font-display);font-size:1.15rem;margin-bottom:4px}
 .brief span{color:var(--muted);font-size:15px}
 
@@ -91,7 +95,7 @@ section{padding:56px 0 8px}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .card h3{font-size:1.4rem;font-weight:700}
-.card .tag{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}
+.card .tag{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--accent-text)}
 .facts{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
 .facts li{display:grid;grid-template-columns:84px 1fr;gap:8px;padding-top:8px;border-top:1px dashed var(--line)}
 .facts li span:first-child{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;padding-top:2px}
@@ -105,26 +109,26 @@ section{padding:56px 0 8px}
 /* Invention */
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;align-items:stretch}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;min-width:0}
-.visual{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(160deg,var(--mast),#1B2A7A);color:var(--mast-ink);border:0}
+.visual{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(160deg,var(--mast),#2B2B31);color:var(--mast-ink);border:0}
 .visual svg{width:100%;max-width:300px;height:auto}
-.visual .cap{font-size:14px;color:#C5CDF2;text-align:center;max-width:34ch}
+.visual .cap{font-size:14px;color:#C4C2BA;text-align:center;max-width:34ch}
 .spec{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}
 .spec div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-.spec b{display:block;font-family:var(--font-display);font-size:1.5rem;color:var(--accent)}
+.spec b{display:block;font-family:var(--font-display);font-size:1.5rem;color:var(--accent-text)}
 .spec span{font-size:14px;color:var(--muted)}
 .note{border-left:4px solid var(--signal);background:color-mix(in srgb,var(--signal) 16%,transparent);padding:12px 16px;border-radius:0 12px 12px 0;font-size:15px;margin-top:14px}
 
 /* Case */
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
-.stat b{display:block;font-family:var(--font-display);font-size:clamp(2rem,5vw,2.8rem);font-weight:800;line-height:1;color:var(--accent)}
+.stat b{display:block;font-family:var(--font-display);font-size:clamp(2rem,5vw,2.8rem);font-weight:800;line-height:1;color:var(--accent-text)}
 .stat span{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
 .timeline{list-style:none;margin:0;padding:0;position:relative}
 .timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
 .timeline li{position:relative;padding:0 0 18px 36px}
 .timeline li::before{content:"";position:absolute;left:2px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--card);border:3px solid var(--accent)}
 .timeline li:last-child{padding-bottom:0}
-.timeline .when{font-size:13px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+.timeline .when{font-size:13px;font-weight:600;color:var(--accent-text);text-transform:uppercase;letter-spacing:.06em}
 .lessons{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
 .lessons div{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:16px}
 .lessons b{font-family:var(--font-display);display:block;margin-bottom:4px}
@@ -134,7 +138,7 @@ section{padding:56px 0 8px}
 .challenge h2{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800}
 .challenge p{margin-top:10px}
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:st}
-.steps li{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:baseline;background:rgba(255,255,255,.16);padding:12px 14px;border-radius:12px}
+.steps li{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:baseline;background:rgba(11,11,13,.10);padding:12px 14px;border-radius:12px}
 .steps b{font-family:var(--font-display);font-size:15px}
 /* Transparency */
 .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
@@ -159,15 +163,15 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:14px}
 .srcs a{margin-right:10px}
 .arch{display:grid;gap:14px}
 .arch a.row{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
-.arch a.row:hover{border-color:var(--accent)}
-.arch .meta{font-size:13px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+.arch a.row:hover{border-color:var(--accent-text)}
+.arch .meta{font-size:13px;font-weight:600;color:var(--accent-text);text-transform:uppercase;letter-spacing:.06em}
 .arch .t{font-family:var(--font-display);font-weight:700;font-size:1.3rem;margin:4px 0}
 @media (max-width:860px){.stat-row{grid-template-columns:1fr}}
 
 </style>
 </head>
 <body>
-<header class="mast"><div class="wrap"><div class="topbar"><span><b>YouthStack</b> · Archive</span></div>
+<header class="mast"><div class="wrap"><div class="topbar"><span class="brand"><span class="lock"><svg viewBox="0 0 100 87" aria-hidden="true" style="height:1.9em;width:auto"><g fill="#F4B61A" stroke="#F4B61A" stroke-width="1.6" stroke-linejoin="round"><polygon points="6.7,19.2 49.4,4.9 93.3,19.2 93.3,25.6 49.4,39.1 6.7,25.6"/><polygon points="6.7,38.5 16,33.6 49.4,44.2 84,34.4 93.3,37.4 93.3,47.4 49.4,60.9 6.7,47.4"/><polygon points="6.7,57.7 14.1,54.9 49.4,66 84.6,55.8 93.3,59 93.3,66 49.4,81.4 6.7,66.7"/></g></svg><img src="/assets/wordmark-dark.png" alt="YouthStack" width="142" height="28"></span> · Archive</span></div>
 <h1>YouthStack<br><span>Weekly</span></h1><p class="lede">Every issue, newest first. Nothing is ever removed.</p></div></header>
 <main class="wrap"><section><div class="arch"><a class="row" href="issues/01/"><span class="meta">Issue 01 · 11 December 2026</span><div class="t">Free tools, a needle free glucose patch and the Cal AI story</div><span class="small">Startup School, Hack Club, GitHub Student Pack, Biolinq Shine and Cal AI.</span></a></div></section></main>
 <footer><div class="wrap">New issue every three days. Prepared with the help of AI, sources linked in each issue.</div></footer>
