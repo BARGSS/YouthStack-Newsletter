@@ -48,6 +48,8 @@ p{margin:0}
 .mast .wrap{position:relative;z-index:1;padding-top:22px;padding-bottom:56px}
 .topbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:#B8B6AE}
 .brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:#B8B6AE}.lock{display:inline-flex;align-items:center;gap:.5em}.lock img{height:1.35em;width:auto}
+a.lock{color:inherit;text-decoration:none;border-radius:6px}
+a.lock:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
 .pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.02em}
 .pill.draft{background:var(--signal);color:var(--signal-ink)}
 .mast h1{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:800;margin-top:44px;letter-spacing:-.02em}

@@ -66,6 +66,8 @@ p{margin:0}
 .mast .wrap{position:relative;z-index:1;padding-top:22px;padding-bottom:56px}
 .topbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:#B8B6AE}
 .brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:#B8B6AE}.lock{display:inline-flex;align-items:center;gap:.5em}.lock img{height:1.35em;width:auto}
+a.lock{color:inherit;text-decoration:none;border-radius:6px}
+a.lock:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
 .pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.02em}
 .pill.draft{background:var(--signal);color:var(--signal-ink)}
 .mast h1{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:800;margin-top:44px;letter-spacing:-.02em}
@@ -162,7 +164,7 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:14px}
 <header class="mast">
   <div class="wrap">
     <div class="topbar">
-      <span class="brand"><span class="lock"><svg viewBox="0 0 100 87" aria-hidden="true" style="height:1.9em;width:auto"><g fill="#F4B61A" stroke="#F4B61A" stroke-width="1.6" stroke-linejoin="round"><polygon points="6.7,19.2 49.4,4.9 93.3,19.2 93.3,25.6 49.4,39.1 6.7,25.6"/><polygon points="6.7,38.5 16,33.6 49.4,44.2 84,34.4 93.3,37.4 93.3,47.4 49.4,60.9 6.7,47.4"/><polygon points="6.7,57.7 14.1,54.9 49.4,66 84.6,55.8 93.3,59 93.3,66 49.4,81.4 6.7,66.7"/></g></svg><img src="/assets/wordmark-dark.png" alt="YouthStack" width="142" height="28"></span> · Issue 01 · 11 December 2026</span>
+      <span class="brand"><a class="lock" href="/" aria-label="YouthStack, home page"><svg viewBox="0 0 100 87" aria-hidden="true" style="height:1.9em;width:auto"><g fill="#F4B61A" stroke="#F4B61A" stroke-width="1.6" stroke-linejoin="round"><polygon points="6.7,19.2 49.4,4.9 93.3,19.2 93.3,25.6 49.4,39.1 6.7,25.6"/><polygon points="6.7,38.5 16,33.6 49.4,44.2 84,34.4 93.3,37.4 93.3,47.4 49.4,60.9 6.7,47.4"/><polygon points="6.7,57.7 14.1,54.9 49.4,66 84.6,55.8 93.3,59 93.3,66 49.4,81.4 6.7,66.7"/></g></svg><img src="/assets/wordmark-dark.png" alt="YouthStack" width="142" height="28"></a> · Issue 01 · 11 December 2026</span>
     </div>
     <h1>YouthStack<br><span>Weekly</span></h1>
     <p class="lede">One short read for young people who build things. Free resources you can use this week, one new idea from the world of inventions, and one real company to learn from. Every claim links to its source.</p>
