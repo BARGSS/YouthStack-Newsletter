@@ -30,7 +30,11 @@ EXTRA_CSS = """
 .arch a.row:hover{border-color:var(--accent-text)}
 .arch .meta{font-size:13px;font-weight:600;color:var(--accent-text);text-transform:uppercase;letter-spacing:.06em}
 .arch .t{font-family:var(--font-display);font-weight:700;font-size:1.3rem;margin:4px 0}
-@media (max-width:860px){.stat-row{grid-template-columns:1fr}}
+.reads{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.reads .card h3{font-family:var(--font-display);font-weight:700;font-size:1.2rem;margin:10px 0 2px}
+.reads .by{font-size:14px;color:var(--muted);margin:0 0 10px}
+.reads .lvl{font-size:13px;color:var(--muted);margin-top:10px}
+@media (max-width:860px){.stat-row,.reads{grid-template-columns:1fr}}
 """
 
 HEAD = """<!DOCTYPE html>
@@ -73,6 +77,23 @@ def stats(items):
     ) + "</div>"
 
 
+def reading(items):
+    """Optional section: up to three book or article picks (wealth, finance, brain)."""
+    if not items:
+        return ""
+    cards = ""
+    for it in items:
+        link = (f'<p class="srcs"><a href="{e(it["url"])}" target="_blank" rel="noopener">More about it</a></p>'
+                if it.get("url") else "")
+        cards += (f'<article class="card"><span class="tag">{e(it["topic"])}</span>'
+                  f'<h3>{e(it["title"])}</h3><p class="by">{e(it["author"])}, {e(it["year"])}</p>'
+                  f'<p>{e(it["why"])}</p><p class="lvl">{e(it["level"])}</p>{link}</article>')
+    return ('<section id="reading"><div class="sec-head"><span class="n">04</span><h2>Reading list</h2></div>'
+            '<p class="sec-sub">Three picks: how money works, how to manage it, and how the human brain handles money and decisions. '
+            'Real books you can find in a library or a bookshop. Our short take, not a review.</p>'
+            f'<div class="reads">{cards}</div></section>')
+
+
 def render_issue(d, draft=False):
     n = int(d["number"])
     nn = f"{n:02d}"
@@ -82,12 +103,13 @@ def render_issue(d, draft=False):
                       css=css(), extra=EXTRA_CSS)
     if draft:
         out = out.replace("<head>", '<head>\n<meta name="robots" content="noindex,nofollow">', 1)
+    rnav = '<a href="#reading">Reading list</a>' if d.get("reading") else ""
     badge = '<span class="pill draft">Draft for approval</span>' if draft else '<a href="../../" style="color:#B8B6AE">All issues</a>'
     out += f"""<header class="mast"><div class="wrap">
   <div class="topbar"><span class="brand">{LOCK} · Issue {nn} · {e(d["date_label"])}</span>{badge}</div>
   <h1>YouthStack<br><span>Weekly</span></h1>
   <p class="lede">{e(d["lede"])}</p>
-  <nav class="nav" aria-label="Sections"><a href="#market">Market watch</a><a href="#resource">Free resource</a><a href="#invention">Invention</a><a href="#move">This week's move</a></nav>
+  <nav class="nav" aria-label="Sections"><a href="#market">Market watch</a><a href="#resource">Free resource</a><a href="#invention">Invention</a>{rnav}<a href="#move">This week's move</a></nav>
 </div></header>
 <main class="wrap">
   <div class="brief">
@@ -106,6 +128,7 @@ def render_issue(d, draft=False):
   <section id="invention"><div class="sec-head"><span class="n">03</span><h2>{e(inv["title"])}</h2></div>
     <div class="panel"><p>{e(inv["summary"])}</p>{stats(inv.get("stats", []))}
     <p class="note"><b>Our reading.</b> {e(inv["takeaway"])}</p>{links(inv["sources"])}</div></section>
+  {reading(d.get("reading"))}
   <section id="move"><div class="challenge"><div><h2>This week's move</h2>
     <p>Reading is the easy part. Do one small step and tell the server what you did.</p></div>
     <ol class="steps">{"".join(f'<li><b>Step {i+1}</b><span>{e(s)}</span></li>' for i, s in enumerate(d["move"]))}</ol></div></section>

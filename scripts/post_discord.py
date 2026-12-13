@@ -26,6 +26,7 @@ payload = {
             {"name": "Market watch", "value": cut(d["headline"]["title"], 1000), "inline": True},
             {"name": "Free resource", "value": cut(d["resource"]["title"], 1000), "inline": True},
             {"name": "Invention", "value": cut(d["invention"]["title"], 1000), "inline": True},
+            *([{"name": "Reading list", "value": cut(" | ".join(f'{r["title"]} ({r["author"]})' for r in d["reading"]), 1000), "inline": False}] if d.get("reading") else []),
             {"name": "This week's move", "value": cut(d["move"][0], 1000), "inline": False},
         ],
         "footer": {"text": "Prepared with AI and published without human review. Sources are linked, check them yourself."},
