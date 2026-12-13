@@ -1,0 +1,15 @@
+{
+  "type": "invention",
+  "date": "2026-12-13",
+  "title": "ICEBERG 2.0, an AI model that helps identify unknown molecules",
+  "summary": "Researchers at MIT and partner institutions built a deep-learning model that predicts how a molecule breaks into fragments in a mass spectrometer, then ranks candidate structures that could explain the measurements. It matters because most molecules are missing from reference libraries, so scientists often cannot name what they detect. The team reports that its top 10 suggestions identified unknown molecules with up to 92% accuracy, and that the top suggestion improved by 15% over the earlier version. It also did better than a leading commercial method. Case studies included a pesticide breakdown product in water and biomarkers linked to depression and tuberculous meningitis. The work was published in Nature Methods on the date of the MIT announcement.",
+  "stats": [
+    {"big": "92%", "label": "top 10 accuracy, at best"},
+    {"big": "15%", "label": "better top 1 accuracy than the first ICEBERG"}
+  ],
+  "takeaway": "This is published research, not a product you can buy. The useful idea for builders is that models with built-in physical knowledge can work where data is scarce.",
+  "sources": [
+    {"name": "MIT News", "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"},
+    {"name": "Nature Methods paper", "url": "https://www.nature.com/articles/s41592-026-03376-4"}
+  ]
+}
