@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouthStack Weekly issue 02</title>
+<meta name="description" content="Blue Origin raised more than $10 billion from outside investors for the first time. A free Y Combinator course can take your idea to first users, and MIT built an AI that helps name unknown molecules.">
+<meta property="og:title" content="YouthStack Weekly issue 02">
+<meta property="og:description" content="Blue Origin raised more than $10 billion from outside investors for the first time. A free Y Combinator course can take your idea to first users, and MIT built an AI that helps name unknown molecules.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://youthstack.net/assets/banner-generic.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* YouthStack brand tokens v1.1: yellow is a fill, amber is for text on light, blue only for links. */
+:root{
+  --paper:#EBE8DD;
+  --card:#F6F4ED;
+  --ink:#0B0B0D;
+  --muted:#54524C;
+  --line:#D6D2C4;
+  --accent:#F4B61A;
+  --accent-ink:#0B0B0D;
+  --accent-text:#8A5A00;
+  --link:#2F4BE0;
+  --signal:#F4B61A;
+  --signal-ink:#0B0B0D;
+  --mast:#0B0B0D;
+  --mast-ink:#ECEAE3;
+  --good:#12805C;
+  --warn:#8A5A00;
+  --font-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --font-body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0B0B0D;--card:#151518;--ink:#ECEAE3;--muted:#A4A4AB;--line:#2A2A2F;
+    --accent:#F4B61A;--accent-ink:#0B0B0D;--accent-text:#F4B61A;--link:#9DB0FF;
+    --mast:#050506;--mast-ink:#ECEAE3;--good:#4FD1A1;--warn:#F0B35A;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0B0B0D;--card:#151518;--ink:#ECEAE3;--muted:#A4A4AB;--line:#2A2A2F;
+  --accent:#F4B61A;--accent-ink:#0B0B0D;--accent-text:#F4B61A;--link:#9DB0FF;
+  --mast:#050506;--mast-ink:#ECEAE3;--good:#4FD1A1;--warn:#F0B35A;color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--signal);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--font-display);line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* Masthead */
+.mast{background:var(--mast);color:var(--mast-ink);position:relative;overflow:hidden}
+.mast::before,.mast::after{content:"";position:absolute;left:50%;border:1px solid rgba(244,182,26,.35);border-radius:28px;transform:translateX(-50%) rotate(-4deg);pointer-events:none}
+.mast::before{width:860px;height:200px;bottom:-110px;background:rgba(244,182,26,.10)}
+.mast::after{width:760px;height:200px;bottom:-140px;background:rgba(236,234,227,.05);transform:translateX(-50%) rotate(3deg)}
+.mast .wrap{position:relative;z-index:1;padding-top:22px;padding-bottom:56px}
+.topbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:#B8B6AE}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:#B8B6AE}.lock{display:inline-flex;align-items:center;gap:.5em}.lock img{height:1.35em;width:auto}
+a.lock{color:inherit;text-decoration:none;border-radius:6px}
+a.lock:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.02em}
+.pill.draft{background:var(--signal);color:var(--signal-ink)}
+.mast h1{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:800;margin-top:44px;letter-spacing:-.02em}
+.mast h1 span{color:var(--signal)}
+.mast .lede{max-width:56ch;margin-top:18px;font-size:1.15rem;color:#D6D4CC}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.nav a{color:var(--mast-ink);text-decoration:none;border:1px solid rgba(255,255,255,.28);padding:7px 14px;border-radius:999px;font-size:15px}
+.nav a:hover{background:rgba(255,255,255,.1)}
+
+/* Sections */
+section{padding:56px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.sec-head .n{font-family:var(--font-display);font-weight:800;font-size:15px;color:var(--accent-ink);background:var(--accent);padding:4px 10px;border-radius:8px}
+.sec-head h2{font-size:clamp(1.8rem,4.5vw,2.6rem);font-weight:800}
+.sec-sub{color:var(--muted);max-width:62ch;margin:-8px 0 22px}
+
+.brief{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-34px;position:relative;z-index:2}
+.brief div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 10px 30px -18px rgba(11,11,13,.40)}
+.brief b{display:block;font-family:var(--font-display);font-size:1.15rem;margin-bottom:4px}
+.brief span{color:var(--muted);font-size:15px}
+
+.filter{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.filter .lab{font-size:15px;color:var(--muted);margin-right:4px}
+.chip{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.card h3{font-size:1.4rem;font-weight:700}
+.card .tag{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--accent-text)}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
+.facts li{display:grid;grid-template-columns:84px 1fr;gap:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.facts li span:first-child{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;padding-top:2px}
+.fit{font-size:14px;font-weight:600;padding:6px 10px;border-radius:10px;border:1px solid var(--line)}
+.fit.yes{color:var(--good)}
+.fit.maybe{color:var(--warn)}
+.card .go{margin-top:auto;font-weight:600}
+.card.dim{opacity:.45}
+.small{font-size:14px;color:var(--muted)}
+
+/* Invention */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;align-items:stretch}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;min-width:0}
+.visual{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(160deg,var(--mast),#2B2B31);color:var(--mast-ink);border:0}
+.visual svg{width:100%;max-width:300px;height:auto}
+.visual .cap{font-size:14px;color:#C4C2BA;text-align:center;max-width:34ch}
+.spec{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}
+.spec div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.spec b{display:block;font-family:var(--font-display);font-size:1.5rem;color:var(--accent-text)}
+.spec span{font-size:14px;color:var(--muted)}
+.note{border-left:4px solid var(--signal);background:color-mix(in srgb,var(--signal) 16%,transparent);padding:12px 16px;border-radius:0 12px 12px 0;font-size:15px;margin-top:14px}
+
+/* Case */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{display:block;font-family:var(--font-display);font-size:clamp(2rem,5vw,2.8rem);font-weight:800;line-height:1;color:var(--accent-text)}
+.stat span{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 18px 36px}
+.timeline li::before{content:"";position:absolute;left:2px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--card);border:3px solid var(--accent)}
+.timeline li:last-child{padding-bottom:0}
+.timeline .when{font-size:13px;font-weight:600;color:var(--accent-text);text-transform:uppercase;letter-spacing:.06em}
+.lessons{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.lessons div{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:16px}
+.lessons b{font-family:var(--font-display);display:block;margin-bottom:4px}
+
+/* Challenge */
+.challenge{background:var(--accent);color:var(--accent-ink);border-radius:22px;padding:28px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}
+.challenge h2{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800}
+.challenge p{margin-top:10px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:st}
+.steps li{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:baseline;background:rgba(11,11,13,.10);padding:12px 14px;border-radius:12px}
+.steps b{font-family:var(--font-display);font-size:15px}
+/* Transparency */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.trust div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.trust b{font-family:var(--font-display);display:block;margin-bottom:6px;font-size:1.05rem}
+.trust p{font-size:15px;color:var(--muted)}
+.sources{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;font-size:15px}
+.sources ol{margin:10px 0 0;padding-left:20px;display:grid;gap:6px;overflow-wrap:anywhere}
+footer{padding:40px 0 60px;color:var(--muted);font-size:14px}
+
+@media (max-width:860px){
+  .grid3,.lessons,.stats,.brief,.trust{grid-template-columns:1fr}
+  .split,.challenge{grid-template-columns:1fr}
+  .brief{margin-top:-26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.stat-row .stat b{font-size:clamp(1.6rem,4vw,2.3rem)}
+.srcs{font-size:14px;color:var(--muted);margin-top:12px}
+.srcs a{margin-right:10px}
+.arch{display:grid;gap:14px}
+.arch a.row{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.arch a.row:hover{border-color:var(--accent-text)}
+.arch .meta{font-size:13px;font-weight:600;color:var(--accent-text);text-transform:uppercase;letter-spacing:.06em}
+.arch .t{font-family:var(--font-display);font-weight:700;font-size:1.3rem;margin:4px 0}
+.reads{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.reads .card h3{font-family:var(--font-display);font-weight:700;font-size:1.2rem;margin:10px 0 2px}
+.reads .by{font-size:14px;color:var(--muted);margin:0 0 10px}
+.reads .lvl{font-size:13px;color:var(--muted);margin-top:10px}
+@media (max-width:860px){.stat-row,.reads{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <div class="topbar"><span class="brand"><a class="lock" href="/" aria-label="YouthStack, home page"><svg viewBox="0 0 100 87" aria-hidden="true" style="height:1.9em;width:auto"><g fill="#F4B61A" stroke="#F4B61A" stroke-width="1.6" stroke-linejoin="round"><polygon points="6.7,19.2 49.4,4.9 93.3,19.2 93.3,25.6 49.4,39.1 6.7,25.6"/><polygon points="6.7,38.5 16,33.6 49.4,44.2 84,34.4 93.3,37.4 93.3,47.4 49.4,60.9 6.7,47.4"/><polygon points="6.7,57.7 14.1,54.9 49.4,66 84.6,55.8 93.3,59 93.3,66 49.4,81.4 6.7,66.7"/></g></svg><img src="/assets/wordmark-dark.png" alt="YouthStack" width="142" height="28"></a> · Issue 02 · 14 December 2026</span><span class="pill draft">Draft for approval</span></div>
+  <h1>YouthStack<br><span>Weekly</span></h1>
+  <p class="lede">Blue Origin raised more than $10 billion from outside investors for the first time. A free Y Combinator course can take your idea to first users, and MIT built an AI that helps name unknown molecules.</p>
+  <nav class="nav" aria-label="Sections"><a href="#market">Market watch</a><a href="#resource">Free resource</a><a href="#invention">Invention</a><a href="#reading">Reading list</a><a href="#move">This week's move</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="brief">
+    <div><b>Market watch</b><span>Blue Origin raises more than $10 billion at a valuation above $140 billion</span></div>
+    <div><b>Free resource</b><span>Startup School by Y Combinator</span></div>
+    <div><b>Invention</b><span>ICEBERG 2.0, an AI model that helps identify unknown molecules</span></div>
+  </div>
+  <section id="market"><div class="sec-head"><span class="n">01</span><h2>Blue Origin raises more than $10 billion at a valuation above $140 billion</h2></div>
+    <div class="panel"><p>On 7 December 2026 Blue Origin, the space company founded by Jeff Bezos, said it raised more than $10 billion in its first funding round open to outside investors. The company is valued at more than $140 billion. Coatue and Bezos led the round. Amazon, Nvidia and OpenAI took part, along with Accel, Fidelity, Goldman Sachs Asset and Wealth Management, JPMorgan Chase and Khosla Ventures, among others. Blue Origin says the money will go to making and launching its New Glenn rocket more often, and to two satellite networks called TeraWave and Project Sunrise. Reuters reports that the company aims for multiple weekly flights by the end of the decade. The CEO said going public is the eventual outcome, with no date given.</p><div class="stat-row"><div class="stat"><b>$10B+</b><span>raised in the first outside round</span></div><div class="stat"><b>$140B+</b><span>company valuation</span></div></div>
+    <p class="note"><b>Our reading.</b> A valuation is what investors agree to pay, not profit. The round shows how much money is flowing into space infrastructure, but Blue Origin has not announced an IPO date.</p><p class="srcs">Sources: <a href="https://www.thestar.com.my/tech/tech-news/2026/12/07/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation" target="_blank" rel="noopener">Reuters via The Star</a> <a href="https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/" target="_blank" rel="noopener">GeekWire</a></p></div></section>
+  <section id="resource"><div class="sec-head"><span class="n">02</span><h2>Startup School by Y Combinator</h2></div>
+    <article class="card"><span class="tag">Course</span><p>A free online course on how to start a startup, from Y Combinator. It is self-paced over about 7 weeks at 1 to 2 hours a week, with lessons from YC partners and industry leaders, a weekly tool to track progress and a co-founder matching platform.</p>
+    <ul class="facts"><li><span>Cost</span><span>Free. The official page says it is completely free and needs only a device with internet access.</span></li><li><span>You get</span><span>Video lessons, a weekly progress tracker and access to YC co-founder matching.</span></li><li><span>Catch</span><span>Co-founder matching needs a profile that must be approved, which can take up to a week. Taking part is not required for a YC application and does not guarantee admission.</span></li></ul>
+    <p class="fit maybe">Age: no age limit is listed for the course. The YC Terms of Use say people under 13 cannot register on the site, so 13 is the minimum.</p>
+    <a class="go" href="https://www.startupschool.org/" target="_blank" rel="noopener">Open Startup School</a></article></section>
+  <section id="invention"><div class="sec-head"><span class="n">03</span><h2>ICEBERG 2.0, an AI model that helps identify unknown molecules</h2></div>
+    <div class="panel"><p>Researchers at MIT and partner institutions built a deep-learning model that predicts how a molecule breaks into fragments in a mass spectrometer, then ranks candidate structures that could explain the measurements. It matters because most molecules are missing from reference libraries, so scientists often cannot name what they detect. The team reports that its top 10 suggestions identified unknown molecules with up to 92% accuracy, and that the top suggestion improved by 15% over the earlier version. It also did better than a leading commercial method. Case studies included a pesticide breakdown product in water and biomarkers linked to depression and tuberculous meningitis. The work was published in Nature Methods on the date of the MIT announcement.</p><div class="stat-row"><div class="stat"><b>92%</b><span>top 10 accuracy, at best</span></div><div class="stat"><b>15%</b><span>better top 1 accuracy than the first ICEBERG</span></div></div>
+    <p class="note"><b>Our reading.</b> This is published research, not a product you can buy. The useful idea for builders is that models with built-in physical knowledge can work where data is scarce.</p><p class="srcs">Sources: <a href="https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209" target="_blank" rel="noopener">MIT News</a> <a href="https://www.nature.com/articles/s41592-026-03376-4" target="_blank" rel="noopener">Nature Methods paper</a></p></div></section>
+  <section id="reading"><div class="sec-head"><span class="n">04</span><h2>Reading list</h2></div><p class="sec-sub">Three picks: how money works, how to manage it, and how the human brain handles money and decisions. Real books you can find in a library or a bookshop. Our short take, not a review.</p><div class="reads"><article class="card"><span class="tag">How money works</span><h3>The Almanack of Naval Ravikant</h3><p class="by">Eric Jorgenson, 2020</p><p>A collection of Naval Ravikant&#x27;s ideas on building wealth through ownership and skills, free to read online from the publisher. It is one investor&#x27;s opinion, so read it critically.</p><p class="lvl">Easy read, opinionated.</p></article><article class="card"><span class="tag">Managing money</span><h3>The Psychology of Money</h3><p class="by">Morgan Housel, 2020</p><p>Short stories on why behaviour matters more than being clever with money. Easy to read in small pieces.</p><p class="lvl">Easy read, no finance background needed.</p></article><article class="card"><span class="tag">Brain</span><h3>Make It Stick</h3><p class="by">Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel, 2014</p><p>What learning research says works: testing yourself, spacing practice and mixing topics, instead of rereading.</p><p class="lvl">Easy to medium. Great for students.</p></article></div></section>
+  <section id="move"><div class="challenge"><div><h2>This week's move</h2>
+    <p>Reading is the easy part. Do one small step and tell the server what you did.</p></div>
+    <ol class="steps"><li><b>Step 1</b><span>Open Startup School and watch the first lesson this week, then write your idea in one sentence.</span></li><li><b>Step 2</b><span>Find one company that raised money recently and look up what it says the money is for. Note whether that matches your own idea of what a startup needs.</span></li><li><b>Step 3</b><span>Post your one sentence idea and what you learned in the YouthStack Discord server.</span></li></ol></div></section>
+  <section><div class="sources"><b>How this issue was made</b>
+    <p style="margin-top:8px">This issue was prepared and published automatically with the help of AI, with no human review before it went out. Every fact links to a source. Please open the links and check them yourself. Nothing here is financial or medical advice.</p></div></section>
+</main>
+<footer><div class="wrap"><a href="../../">All issues</a> · YouthStack Weekly, issue 02</div></footer>
+</body></html>

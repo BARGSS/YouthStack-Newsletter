@@ -1,0 +1,15 @@
+{
+  "type": "market",
+  "date": "2026-12-14",
+  "title": "Blue Origin raises more than $10 billion at a valuation above $140 billion",
+  "summary": "On 7 December 2026 Blue Origin, the space company founded by Jeff Bezos, said it raised more than $10 billion in its first funding round open to outside investors. The company is valued at more than $140 billion. Coatue and Bezos led the round. Amazon, Nvidia and OpenAI took part, along with Accel, Fidelity, Goldman Sachs Asset and Wealth Management, JPMorgan Chase and Khosla Ventures, among others. Blue Origin says the money will go to making and launching its New Glenn rocket more often, and to two satellite networks called TeraWave and Project Sunrise. Reuters reports that the company aims for multiple weekly flights by the end of the decade. The CEO said going public is the eventual outcome, with no date given.",
+  "stats": [
+    {"big": "$10B+", "label": "raised in the first outside round"},
+    {"big": "$140B+", "label": "company valuation"}
+  ],
+  "takeaway": "A valuation is what investors agree to pay, not profit. The round shows how much money is flowing into space infrastructure, but Blue Origin has not announced an IPO date.",
+  "sources": [
+    {"name": "Reuters via The Star", "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation"},
+    {"name": "GeekWire", "url": "https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/"}
+  ]
+}

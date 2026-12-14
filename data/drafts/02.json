@@ -1,0 +1,108 @@
+{
+ "number": 2,
+ "date_label": "14 December 2026",
+ "lede": "Blue Origin raised more than $10 billion from outside investors for the first time. A free Y Combinator course can take your idea to first users, and MIT built an AI that helps name unknown molecules.",
+ "headline": {
+  "title": "Blue Origin raises more than $10 billion at a valuation above $140 billion",
+  "summary": "On 7 December 2026 Blue Origin, the space company founded by Jeff Bezos, said it raised more than $10 billion in its first funding round open to outside investors. The company is valued at more than $140 billion. Coatue and Bezos led the round. Amazon, Nvidia and OpenAI took part, along with Accel, Fidelity, Goldman Sachs Asset and Wealth Management, JPMorgan Chase and Khosla Ventures, among others. Blue Origin says the money will go to making and launching its New Glenn rocket more often, and to two satellite networks called TeraWave and Project Sunrise. Reuters reports that the company aims for multiple weekly flights by the end of the decade. The CEO said going public is the eventual outcome, with no date given.",
+  "stats": [
+   {
+    "big": "$10B+",
+    "label": "raised in the first outside round"
+   },
+   {
+    "big": "$140B+",
+    "label": "company valuation"
+   }
+  ],
+  "takeaway": "A valuation is what investors agree to pay, not profit. The round shows how much money is flowing into space infrastructure, but Blue Origin has not announced an IPO date.",
+  "sources": [
+   {
+    "name": "Reuters via The Star",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation"
+   },
+   {
+    "name": "GeekWire",
+    "url": "https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/"
+   }
+  ]
+ },
+ "resource": {
+  "tag": "Course",
+  "title": "Startup School by Y Combinator",
+  "summary": "A free online course on how to start a startup, from Y Combinator. It is self-paced over about 7 weeks at 1 to 2 hours a week, with lessons from YC partners and industry leaders, a weekly tool to track progress and a co-founder matching platform.",
+  "facts": [
+   {
+    "k": "Cost",
+    "v": "Free. The official page says it is completely free and needs only a device with internet access."
+   },
+   {
+    "k": "You get",
+    "v": "Video lessons, a weekly progress tracker and access to YC co-founder matching."
+   },
+   {
+    "k": "Catch",
+    "v": "Co-founder matching needs a profile that must be approved, which can take up to a week. Taking part is not required for a YC application and does not guarantee admission."
+   }
+  ],
+  "age": "Age: no age limit is listed for the course. The YC Terms of Use say people under 13 cannot register on the site, so 13 is the minimum.",
+  "url": "https://www.startupschool.org/",
+  "cta": "Open Startup School"
+ },
+ "invention": {
+  "title": "ICEBERG 2.0, an AI model that helps identify unknown molecules",
+  "summary": "Researchers at MIT and partner institutions built a deep-learning model that predicts how a molecule breaks into fragments in a mass spectrometer, then ranks candidate structures that could explain the measurements. It matters because most molecules are missing from reference libraries, so scientists often cannot name what they detect. The team reports that its top 10 suggestions identified unknown molecules with up to 92% accuracy, and that the top suggestion improved by 15% over the earlier version. It also did better than a leading commercial method. Case studies included a pesticide breakdown product in water and biomarkers linked to depression and tuberculous meningitis. The work was published in Nature Methods on the date of the MIT announcement.",
+  "stats": [
+   {
+    "big": "92%",
+    "label": "top 10 accuracy, at best"
+   },
+   {
+    "big": "15%",
+    "label": "better top 1 accuracy than the first ICEBERG"
+   }
+  ],
+  "takeaway": "This is published research, not a product you can buy. The useful idea for builders is that models with built-in physical knowledge can work where data is scarce.",
+  "sources": [
+   {
+    "name": "MIT News",
+    "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
+   },
+   {
+    "name": "Nature Methods paper",
+    "url": "https://www.nature.com/articles/s41592-026-03376-4"
+   }
+  ]
+ },
+ "move": [
+  "Open Startup School and watch the first lesson this week, then write your idea in one sentence.",
+  "Find one company that raised money recently and look up what it says the money is for. Note whether that matches your own idea of what a startup needs.",
+  "Post your one sentence idea and what you learned in the YouthStack Discord server."
+ ],
+ "reading": [
+  {
+   "topic": "How money works",
+   "title": "The Almanack of Naval Ravikant",
+   "author": "Eric Jorgenson",
+   "year": "2020",
+   "why": "A collection of Naval Ravikant's ideas on building wealth through ownership and skills, free to read online from the publisher. It is one investor's opinion, so read it critically.",
+   "level": "Easy read, opinionated."
+  },
+  {
+   "topic": "Managing money",
+   "title": "The Psychology of Money",
+   "author": "Morgan Housel",
+   "year": "2020",
+   "why": "Short stories on why behaviour matters more than being clever with money. Easy to read in small pieces.",
+   "level": "Easy read, no finance background needed."
+  },
+  {
+   "topic": "Brain",
+   "title": "Make It Stick",
+   "author": "Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel",
+   "year": "2014",
+   "why": "What learning research says works: testing yourself, spacing practice and mixing topics, instead of rereading.",
+   "level": "Easy to medium. Great for students."
+  }
+ ]
+}
