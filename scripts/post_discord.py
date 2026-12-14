@@ -29,7 +29,7 @@ payload = {
             *([{"name": "Reading list", "value": cut(" | ".join(f'{r["title"]} ({r["author"]})' for r in d["reading"]), 1000), "inline": False}] if d.get("reading") else []),
             {"name": "This week's move", "value": cut(d["move"][0], 1000), "inline": False},
         ],
-        "footer": {"text": "Prepared with AI and published without human review. Sources are linked, check them yourself."},
+        "footer": {"text": "Prepared with AI and reviewed by the YouthStack team. Some mistakes could still be left. Sources are linked, check them yourself."},
     }],
 }
 req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers={"Content-Type": "application/json", "User-Agent": "YouthStackWeekly/1.0"})

@@ -133,7 +133,7 @@ def render_issue(d, draft=False):
     <p>Reading is the easy part. Do one small step and tell the server what you did.</p></div>
     <ol class="steps">{"".join(f'<li><b>Step {i+1}</b><span>{e(s)}</span></li>' for i, s in enumerate(d["move"]))}</ol></div></section>
   <section><div class="sources"><b>How this issue was made</b>
-    <p style="margin-top:8px">This issue was prepared and published automatically with the help of AI, with no human review before it went out. Every fact links to a source. Please open the links and check them yourself. Nothing here is financial or medical advice.</p></div></section>
+    <p style="margin-top:8px">This issue was prepared with the help of AI and reviewed by the YouthStack team before it went out. Some mistakes could still be left in it. Every fact links to a source, so please open the links and check them yourself. Nothing here is financial or medical advice.</p></div></section>
 </main>
 <footer><div class="wrap"><a href="../../">All issues</a> · YouthStack Weekly, issue {nn}</div></footer>
 </body></html>
