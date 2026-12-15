@@ -1,0 +1,21 @@
+{
+  "type": "resource",
+  "date": "2026-12-15",
+  "tag": "Community",
+  "title": "Hack Club, a free community for teen builders",
+  "summary": "Hack Club describes itself as a nonprofit movement of teenagers making projects. Members join a large online community, can start or join a club at their school, and can take part in teen hackathons and events. The site lists more than 400 clubs at high schools worldwide.",
+  "facts": [
+    {"k": "Cost", "v": "Free. The official site says Hack Club is free for every teenager."},
+    {"k": "You get", "v": "An online community of teen makers, clubs, hackathons and events, and perks such as GitHub Education."},
+    {"k": "Catch", "v": "It is built for teens, so adults are not the target audience. Its money tool HCB takes a flat 7% of funds you bring in, works only for charitable projects, and is not for for-profit companies. Support is English only."}
+  ],
+  "age": "Age: 13 to 18. HCB cannot open accounts for anyone under 13, even with a parent's permission.",
+  "url": "https://hackclub.com/",
+  "cta": "Open Hack Club",
+  "takeaway": "A good place to find other teens who ship projects, but it is a community for learning and making, not a path to funding a for-profit startup.",
+  "sources": [
+    {"name": "Hack Club (official)", "url": "https://hackclub.com/"},
+    {"name": "HCB help: who can apply (official)", "url": "https://help.hcb.hackclub.com/en/articles/15409923-who-can-apply-for-fiscal-sponsorship"},
+    {"name": "Wikipedia: Hack Club", "url": "https://en.wikipedia.org/wiki/Hack_Club"}
+  ]
+}
