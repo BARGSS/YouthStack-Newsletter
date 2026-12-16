@@ -1,0 +1,16 @@
+{
+  "type": "invention",
+  "date": "2026-12-16",
+  "title": "A graphene layer makes a tiny X-ray detector far less noisy",
+  "summary": "Researchers led by RMIT University in Australia built a prototype X-ray detector about 2 cm by 2 cm from perovskite, a semiconductor that reacts strongly to X-rays. They replaced the usual top electrode with a sheet of graphene, a layer of carbon one atom thick. In lab tests, the signal doubled when the X-ray dose doubled, and background electrical noise was reduced by a million times compared with a conventional device. The work was published in Advanced Functional Materials.",
+  "stats": [
+    {"big": "2 cm", "label": "size of the prototype, about 2 cm by 2 cm"},
+    {"big": "1 million times", "label": "less background noise than a conventional device, in lab tests"}
+  ],
+  "limits": "The team says it has not been tested in clinical imaging systems. One researcher said it is not a hospital-ready device and the results are still early. The team is looking for industry and clinical partners.",
+  "takeaway": "A good reminder that a small change to one part of a design, here a single electrode, can matter more than a new device, but this is early lab work and not a product yet.",
+  "sources": [
+    {"name": "RMIT University news (primary)", "url": "https://www.rmit.edu.au/news/all-news/2026/dec/x-ray-imaging-device"},
+    {"name": "Xinhua", "url": "https://english.news.cn/20261203/bdc579efd6494102a1acb57545d6c27a/c.html"}
+  ]
+}
