@@ -1,0 +1,116 @@
+{
+ "number": 3,
+ "date_label": "17 December 2026",
+ "lede": "Spotify is cutting about 400 jobs while saying its business is strong. Hack Club offers teen builders a free community, and a graphene layer made a prototype X-ray detector far less noisy.",
+ "headline": {
+  "title": "Spotify cuts about 400 jobs while calling its business strong",
+  "summary": "On 9 December 2026 Spotify said it will cut about 400 jobs, roughly 5% of its workforce. Its filing with the US regulator SEC says the cuts aim to better align the company with its strategic priorities. Proposed changes in some countries, still subject to talks with works councils, could affect up to about 250 more roles in 2027. Spotify expects charges of about 40 to 45 million euros in the fourth quarter of 2026, mostly severance. The co-CEOs say the business is strong and that the industry is going through its biggest shift since piracy and the move to mobile. Spotify reported ahead-of-expectations third quarter results, including 306 million Premium subscribers and ad-supported revenue up 9%.",
+  "stats": [
+   {
+    "big": "400",
+    "label": "jobs cut, about 5% of the workforce"
+   },
+   {
+    "big": "250",
+    "label": "more roles that could be affected in 2027, not yet decided"
+   },
+   {
+    "big": "EUR 40-45M",
+    "label": "expected fourth quarter charges, mostly severance"
+   }
+  ],
+  "takeaway": "Layoffs do not always mean a company is in trouble. Spotify says it is cutting from a position of strength, which is a reminder to read the company's own statement and not only the headline.",
+  "sources": [
+   {
+    "name": "Spotify Form 6-K filed with the SEC (primary)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001639920/000114036126047437/ef20087389_6k.htm"
+   },
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/spotify-cuts-5-percent-of-jobs/"
+   },
+   {
+    "name": "IBTimes UK",
+    "url": "https://www.ibtimes.co.uk/spotify-cut-400-jobs-global-restructuring-1837784"
+   }
+  ]
+ },
+ "resource": {
+  "tag": "Community",
+  "title": "Hack Club, a free community for teen builders",
+  "summary": "Hack Club describes itself as a nonprofit movement of teenagers making projects. Members join a large online community, can start or join a club at their school, and can take part in teen hackathons and events. The site lists more than 400 clubs at high schools worldwide.",
+  "facts": [
+   {
+    "k": "Cost",
+    "v": "Free. The official site says Hack Club is free for every teenager."
+   },
+   {
+    "k": "You get",
+    "v": "An online community of teen makers, clubs, hackathons and events, and perks such as GitHub Education."
+   },
+   {
+    "k": "Catch",
+    "v": "It is built for teens, so adults are not the target audience. Its money tool HCB takes a flat 7% of funds you bring in, works only for charitable projects, and is not for for-profit companies. Support is English only."
+   }
+  ],
+  "age": "Age: 13 to 18. HCB cannot open accounts for anyone under 13, even with a parent's permission.",
+  "url": "https://hackclub.com/",
+  "cta": "Open Hack Club"
+ },
+ "invention": {
+  "title": "A graphene layer makes a tiny X-ray detector far less noisy",
+  "summary": "Researchers led by RMIT University in Australia built a prototype X-ray detector about 2 cm by 2 cm from perovskite, a semiconductor that reacts strongly to X-rays. They replaced the usual top electrode with a sheet of graphene, a layer of carbon one atom thick. In lab tests, the signal doubled when the X-ray dose doubled, and background electrical noise was reduced by a million times compared with a conventional device. The work was published in Advanced Functional Materials. The team says it has not been tested in clinical imaging systems. One researcher said it is not a hospital-ready device and the results are still early. The team is looking for industry and clinical partners.",
+  "stats": [
+   {
+    "big": "2 cm",
+    "label": "size of the prototype, about 2 cm by 2 cm"
+   },
+   {
+    "big": "1 million times",
+    "label": "less background noise than a conventional device, in lab tests"
+   }
+  ],
+  "takeaway": "A good reminder that a small change to one part of a design, here a single electrode, can matter more than a new device, but this is early lab work and not a product yet.",
+  "sources": [
+   {
+    "name": "RMIT University news (primary)",
+    "url": "https://www.rmit.edu.au/news/all-news/2026/dec/x-ray-imaging-device"
+   },
+   {
+    "name": "Xinhua",
+    "url": "https://english.news.cn/20261203/bdc579efd6494102a1acb57545d6c27a/c.html"
+   }
+  ]
+ },
+ "move": [
+  "Read Spotify's own filing (linked above) and compare what it says with the headlines. Note one thing the headline left out.",
+  "Open Hack Club and find one project or event made by teens that you could learn from or join.",
+  "Post what you found in the YouthStack Discord server."
+ ],
+ "reading": [
+  {
+   "topic": "How money works",
+   "title": "The Millionaire Next Door",
+   "author": "Thomas J. Stanley and William D. Danko",
+   "year": "1996",
+   "why": "Based on surveys of wealthy Americans, it argues that many of them built wealth by saving and living below their means. The figures are old, the idea still holds up.",
+   "level": "Medium. Data from 1990s America."
+  },
+  {
+   "topic": "Managing money",
+   "title": "I Will Teach You to Be Rich",
+   "author": "Ramit Sethi",
+   "year": "2009",
+   "why": "A practical six week plan for accounts, saving and investing basics. Written for adults in the US, so adapt the details to your country.",
+   "level": "Easy read, practical."
+  },
+  {
+   "topic": "Brain",
+   "title": "Atomic Habits",
+   "author": "James Clear",
+   "year": "2018",
+   "why": "A practical method for building small habits that stick, useful for study, training and work.",
+   "level": "Easy read."
+  }
+ ]
+}

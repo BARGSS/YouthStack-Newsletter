@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouthStack Weekly issue 03</title>
+<meta name="description" content="Spotify is cutting about 400 jobs while saying its business is strong. Hack Club offers teen builders a free community, and a graphene layer made a prototype X-ray detector far less noisy.">
+<meta property="og:title" content="YouthStack Weekly issue 03">
+<meta property="og:description" content="Spotify is cutting about 400 jobs while saying its business is strong. Hack Club offers teen builders a free community, and a graphene layer made a prototype X-ray detector far less noisy.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://youthstack.net/assets/banner-generic.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* YouthStack brand tokens v1.1: yellow is a fill, amber is for text on light, blue only for links. */
+:root{
+  --paper:#EBE8DD;
+  --card:#F6F4ED;
+  --ink:#0B0B0D;
+  --muted:#54524C;
+  --line:#D6D2C4;
+  --accent:#F4B61A;
+  --accent-ink:#0B0B0D;
+  --accent-text:#8A5A00;
+  --link:#2F4BE0;
+  --signal:#F4B61A;
+  --signal-ink:#0B0B0D;
+  --mast:#0B0B0D;
+  --mast-ink:#ECEAE3;
+  --good:#12805C;
+  --warn:#8A5A00;
+  --font-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --font-body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0B0B0D;--card:#151518;--ink:#ECEAE3;--muted:#A4A4AB;--line:#2A2A2F;
+    --accent:#F4B61A;--accent-ink:#0B0B0D;--accent-text:#F4B61A;--link:#9DB0FF;
+    --mast:#050506;--mast-ink:#ECEAE3;--good:#4FD1A1;--warn:#F0B35A;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0B0B0D;--card:#151518;--ink:#ECEAE3;--muted:#A4A4AB;--line:#2A2A2F;
+  --accent:#F4B61A;--accent-ink:#0B0B0D;--accent-text:#F4B61A;--link:#9DB0FF;
+  --mast:#050506;--mast-ink:#ECEAE3;--good:#4FD1A1;--warn:#F0B35A;color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--signal);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--font-display);line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* Masthead */
+.mast{background:var(--mast);color:var(--mast-ink);position:relative;overflow:hidden}
+.mast::before,.mast::after{content:"";position:absolute;left:50%;border:1px solid rgba(244,182,26,.35);border-radius:28px;transform:translateX(-50%) rotate(-4deg);pointer-events:none}
+.mast::before{width:860px;height:200px;bottom:-110px;background:rgba(244,182,26,.10)}
+.mast::after{width:760px;height:200px;bottom:-140px;background:rgba(236,234,227,.05);transform:translateX(-50%) rotate(3deg)}
+.mast .wrap{position:relative;z-index:1;padding-top:22px;padding-bottom:56px}
+.topbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:#B8B6AE}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:#B8B6AE}.lock{display:inline-flex;align-items:center;gap:.5em}.lock img{height:1.35em;width:auto}
+a.lock{color:inherit;text-decoration:none;border-radius:6px}
+a.lock:focus-visible{outline:2px solid var(--signal);outline-offset:4px}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.02em}
+.pill.draft{background:var(--signal);color:var(--signal-ink)}
+.mast h1{font-size:clamp(2.6rem,8vw,5.2rem);font-weight:800;margin-top:44px;letter-spacing:-.02em}
+.mast h1 span{color:var(--signal)}
+.mast .lede{max-width:56ch;margin-top:18px;font-size:1.15rem;color:#D6D4CC}
+.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.nav a{color:var(--mast-ink);text-decoration:none;border:1px solid rgba(255,255,255,.28);padding:7px 14px;border-radius:999px;font-size:15px}
+.nav a:hover{background:rgba(255,255,255,.1)}
+
+/* Sections */
+section{padding:56px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.sec-head .n{font-family:var(--font-display);font-weight:800;font-size:15px;color:var(--accent-ink);background:var(--accent);padding:4px 10px;border-radius:8px}
+.sec-head h2{font-size:clamp(1.8rem,4.5vw,2.6rem);font-weight:800}
+.sec-sub{color:var(--muted);max-width:62ch;margin:-8px 0 22px}
+
+.brief{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-34px;position:relative;z-index:2}
+.brief div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 10px 30px -18px rgba(11,11,13,.40)}
+.brief b{display:block;font-family:var(--font-display);font-size:1.15rem;margin-bottom:4px}
+.brief span{color:var(--muted);font-size:15px}
+
+.filter{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.filter .lab{font-size:15px;color:var(--muted);margin-right:4px}
+.chip{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:7px 14px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.card h3{font-size:1.4rem;font-weight:700}
+.card .tag{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--accent-text)}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
+.facts li{display:grid;grid-template-columns:84px 1fr;gap:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.facts li span:first-child{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em;padding-top:2px}
+.fit{font-size:14px;font-weight:600;padding:6px 10px;border-radius:10px;border:1px solid var(--line)}
+.fit.yes{color:var(--good)}
+.fit.maybe{color:var(--warn)}
+.card .go{margin-top:auto;font-weight:600}
+.card.dim{opacity:.45}
+.small{font-size:14px;color:var(--muted)}
+
+/* Invention */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;align-items:stretch}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;min-width:0}
+.visual{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(160deg,var(--mast),#2B2B31);color:var(--mast-ink);border:0}
+.visual svg{width:100%;max-width:300px;height:auto}
+.visual .cap{font-size:14px;color:#C4C2BA;text-align:center;max-width:34ch}
+.spec{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}
+.spec div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.spec b{display:block;font-family:var(--font-display);font-size:1.5rem;color:var(--accent-text)}
+.spec span{font-size:14px;color:var(--muted)}
+.note{border-left:4px solid var(--signal);background:color-mix(in srgb,var(--signal) 16%,transparent);padding:12px 16px;border-radius:0 12px 12px 0;font-size:15px;margin-top:14px}
+
+/* Case */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{display:block;font-family:var(--font-display);font-size:clamp(2rem,5vw,2.8rem);font-weight:800;line-height:1;color:var(--accent-text)}
+.stat span{display:block;margin-top:6px;font-size:14px;color:var(--muted)}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 18px 36px}
+.timeline li::before{content:"";position:absolute;left:2px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--card);border:3px solid var(--accent)}
+.timeline li:last-child{padding-bottom:0}
+.timeline .when{font-size:13px;font-weight:600;color:var(--accent-text);text-transform:uppercase;letter-spacing:.06em}
+.lessons{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.lessons div{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:16px}
+.lessons b{font-family:var(--font-display);display:block;margin-bottom:4px}
+
+/* Challenge */
+.challenge{background:var(--accent);color:var(--accent-ink);border-radius:22px;padding:28px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}
+.challenge h2{font-size:clamp(1.7rem,4vw,2.3rem);font-weight:800}
+.challenge p{margin-top:10px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:st}
+.steps li{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:baseline;background:rgba(11,11,13,.10);padding:12px 14px;border-radius:12px}
+.steps b{font-family:var(--font-display);font-size:15px}
+/* Transparency */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.trust div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.trust b{font-family:var(--font-display);display:block;margin-bottom:6px;font-size:1.05rem}
+.trust p{font-size:15px;color:var(--muted)}
+.sources{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;font-size:15px}
+.sources ol{margin:10px 0 0;padding-left:20px;display:grid;gap:6px;overflow-wrap:anywhere}
+footer{padding:40px 0 60px;color:var(--muted);font-size:14px}
+
+@media (max-width:860px){
+  .grid3,.lessons,.stats,.brief,.trust{grid-template-columns:1fr}
+  .split,.challenge{grid-template-columns:1fr}
+  .brief{margin-top:-26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.stat-row .stat b{font-size:clamp(1.6rem,4vw,2.3rem)}
+.srcs{font-size:14px;color:var(--muted);margin-top:12px}
+.srcs a{margin-right:10px}
+.arch{display:grid;gap:14px}
+.arch a.row{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.arch a.row:hover{border-color:var(--accent-text)}
+.arch .meta{font-size:13px;font-weight:600;color:var(--accent-text);text-transform:uppercase;letter-spacing:.06em}
+.arch .t{font-family:var(--font-display);font-weight:700;font-size:1.3rem;margin:4px 0}
+.reads{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.reads .card h3{font-family:var(--font-display);font-weight:700;font-size:1.2rem;margin:10px 0 2px}
+.reads .by{font-size:14px;color:var(--muted);margin:0 0 10px}
+.reads .lvl{font-size:13px;color:var(--muted);margin-top:10px}
+@media (max-width:860px){.stat-row,.reads{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <div class="topbar"><span class="brand"><a class="lock" href="/" aria-label="YouthStack, home page"><svg viewBox="0 0 100 87" aria-hidden="true" style="height:1.9em;width:auto"><g fill="#F4B61A" stroke="#F4B61A" stroke-width="1.6" stroke-linejoin="round"><polygon points="6.7,19.2 49.4,4.9 93.3,19.2 93.3,25.6 49.4,39.1 6.7,25.6"/><polygon points="6.7,38.5 16,33.6 49.4,44.2 84,34.4 93.3,37.4 93.3,47.4 49.4,60.9 6.7,47.4"/><polygon points="6.7,57.7 14.1,54.9 49.4,66 84.6,55.8 93.3,59 93.3,66 49.4,81.4 6.7,66.7"/></g></svg><img src="/assets/wordmark-dark.png" alt="YouthStack" width="142" height="28"></a> · Issue 03 · 17 December 2026</span><span class="pill draft">Draft for approval</span></div>
+  <h1>YouthStack<br><span>Weekly</span></h1>
+  <p class="lede">Spotify is cutting about 400 jobs while saying its business is strong. Hack Club offers teen builders a free community, and a graphene layer made a prototype X-ray detector far less noisy.</p>
+  <nav class="nav" aria-label="Sections"><a href="#market">Market watch</a><a href="#resource">Free resource</a><a href="#invention">Invention</a><a href="#reading">Reading list</a><a href="#move">This week's move</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="brief">
+    <div><b>Market watch</b><span>Spotify cuts about 400 jobs while calling its business strong</span></div>
+    <div><b>Free resource</b><span>Hack Club, a free community for teen builders</span></div>
+    <div><b>Invention</b><span>A graphene layer makes a tiny X-ray detector far less noisy</span></div>
+  </div>
+  <section id="market"><div class="sec-head"><span class="n">01</span><h2>Spotify cuts about 400 jobs while calling its business strong</h2></div>
+    <div class="panel"><p>On 9 December 2026 Spotify said it will cut about 400 jobs, roughly 5% of its workforce. Its filing with the US regulator SEC says the cuts aim to better align the company with its strategic priorities. Proposed changes in some countries, still subject to talks with works councils, could affect up to about 250 more roles in 2027. Spotify expects charges of about 40 to 45 million euros in the fourth quarter of 2026, mostly severance. The co-CEOs say the business is strong and that the industry is going through its biggest shift since piracy and the move to mobile. Spotify reported ahead-of-expectations third quarter results, including 306 million Premium subscribers and ad-supported revenue up 9%.</p><div class="stat-row"><div class="stat"><b>400</b><span>jobs cut, about 5% of the workforce</span></div><div class="stat"><b>250</b><span>more roles that could be affected in 2027, not yet decided</span></div><div class="stat"><b>EUR 40-45M</b><span>expected fourth quarter charges, mostly severance</span></div></div>
+    <p class="note"><b>Our reading.</b> Layoffs do not always mean a company is in trouble. Spotify says it is cutting from a position of strength, which is a reminder to read the company&#x27;s own statement and not only the headline.</p><p class="srcs">Sources: <a href="https://www.sec.gov/Archives/edgar/data/0001639920/000114036126047437/ef20087389_6k.htm" target="_blank" rel="noopener">Spotify Form 6-K filed with the SEC (primary)</a> <a href="https://stockanalysis.com/news/spotify-cuts-5-percent-of-jobs/" target="_blank" rel="noopener">StockAnalysis</a> <a href="https://www.ibtimes.co.uk/spotify-cut-400-jobs-global-restructuring-1837784" target="_blank" rel="noopener">IBTimes UK</a></p></div></section>
+  <section id="resource"><div class="sec-head"><span class="n">02</span><h2>Hack Club, a free community for teen builders</h2></div>
+    <article class="card"><span class="tag">Community</span><p>Hack Club describes itself as a nonprofit movement of teenagers making projects. Members join a large online community, can start or join a club at their school, and can take part in teen hackathons and events. The site lists more than 400 clubs at high schools worldwide.</p>
+    <ul class="facts"><li><span>Cost</span><span>Free. The official site says Hack Club is free for every teenager.</span></li><li><span>You get</span><span>An online community of teen makers, clubs, hackathons and events, and perks such as GitHub Education.</span></li><li><span>Catch</span><span>It is built for teens, so adults are not the target audience. Its money tool HCB takes a flat 7% of funds you bring in, works only for charitable projects, and is not for for-profit companies. Support is English only.</span></li></ul>
+    <p class="fit maybe">Age: 13 to 18. HCB cannot open accounts for anyone under 13, even with a parent&#x27;s permission.</p>
+    <a class="go" href="https://hackclub.com/" target="_blank" rel="noopener">Open Hack Club</a></article></section>
+  <section id="invention"><div class="sec-head"><span class="n">03</span><h2>A graphene layer makes a tiny X-ray detector far less noisy</h2></div>
+    <div class="panel"><p>Researchers led by RMIT University in Australia built a prototype X-ray detector about 2 cm by 2 cm from perovskite, a semiconductor that reacts strongly to X-rays. They replaced the usual top electrode with a sheet of graphene, a layer of carbon one atom thick. In lab tests, the signal doubled when the X-ray dose doubled, and background electrical noise was reduced by a million times compared with a conventional device. The work was published in Advanced Functional Materials. The team says it has not been tested in clinical imaging systems. One researcher said it is not a hospital-ready device and the results are still early. The team is looking for industry and clinical partners.</p><div class="stat-row"><div class="stat"><b>2 cm</b><span>size of the prototype, about 2 cm by 2 cm</span></div><div class="stat"><b>1 million times</b><span>less background noise than a conventional device, in lab tests</span></div></div>
+    <p class="note"><b>Our reading.</b> A good reminder that a small change to one part of a design, here a single electrode, can matter more than a new device, but this is early lab work and not a product yet.</p><p class="srcs">Sources: <a href="https://www.rmit.edu.au/news/all-news/2026/dec/x-ray-imaging-device" target="_blank" rel="noopener">RMIT University news (primary)</a> <a href="https://english.news.cn/20261203/bdc579efd6494102a1acb57545d6c27a/c.html" target="_blank" rel="noopener">Xinhua</a></p></div></section>
+  <section id="reading"><div class="sec-head"><span class="n">04</span><h2>Reading list</h2></div><p class="sec-sub">Three picks: how money works, how to manage it, and how the human brain handles money and decisions. Real books you can find in a library or a bookshop. Our short take, not a review.</p><div class="reads"><article class="card"><span class="tag">How money works</span><h3>The Millionaire Next Door</h3><p class="by">Thomas J. Stanley and William D. Danko, 1996</p><p>Based on surveys of wealthy Americans, it argues that many of them built wealth by saving and living below their means. The figures are old, the idea still holds up.</p><p class="lvl">Medium. Data from 1990s America.</p></article><article class="card"><span class="tag">Managing money</span><h3>I Will Teach You to Be Rich</h3><p class="by">Ramit Sethi, 2009</p><p>A practical six week plan for accounts, saving and investing basics. Written for adults in the US, so adapt the details to your country.</p><p class="lvl">Easy read, practical.</p></article><article class="card"><span class="tag">Brain</span><h3>Atomic Habits</h3><p class="by">James Clear, 2018</p><p>A practical method for building small habits that stick, useful for study, training and work.</p><p class="lvl">Easy read.</p></article></div></section>
+  <section id="move"><div class="challenge"><div><h2>This week's move</h2>
+    <p>Reading is the easy part. Do one small step and tell the server what you did.</p></div>
+    <ol class="steps"><li><b>Step 1</b><span>Read Spotify&#x27;s own filing (linked above) and compare what it says with the headlines. Note one thing the headline left out.</span></li><li><b>Step 2</b><span>Open Hack Club and find one project or event made by teens that you could learn from or join.</span></li><li><b>Step 3</b><span>Post what you found in the YouthStack Discord server.</span></li></ol></div></section>
+  <section><div class="sources"><b>How this issue was made</b>
+    <p style="margin-top:8px">This issue was prepared with the help of AI and reviewed by the YouthStack team before it went out. Some mistakes could still be left in it. Every fact links to a source, so please open the links and check them yourself. Nothing here is financial or medical advice.</p></div></section>
+</main>
+<footer><div class="wrap"><a href="../../">All issues</a> · YouthStack Weekly, issue 03</div></footer>
+</body></html>
