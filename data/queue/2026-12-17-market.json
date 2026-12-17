@@ -1,0 +1,35 @@
+{
+  "type": "market",
+  "date": "2026-12-17",
+  "title": "Spotify cuts about 400 jobs while calling its business strong",
+  "summary": "On 9 December 2026 Spotify said it will cut about 400 jobs, roughly 5% of its workforce. Its filing with the US regulator SEC says the cuts aim to better align the company with its strategic priorities. Proposed changes in some countries, still subject to talks with works councils, could affect up to about 250 more roles in 2027. Spotify expects charges of about 40 to 45 million euros in the fourth quarter of 2026, mostly severance. The co-CEOs say the business is strong and that the industry is going through its biggest shift since piracy and the move to mobile. Spotify reported ahead-of-expectations third quarter results, including 306 million Premium subscribers and ad-supported revenue up 9%.",
+  "stats": [
+    {
+      "big": "400",
+      "label": "jobs cut, about 5% of the workforce"
+    },
+    {
+      "big": "250",
+      "label": "more roles that could be affected in 2027, not yet decided"
+    },
+    {
+      "big": "EUR 40-45M",
+      "label": "expected fourth quarter charges, mostly severance"
+    }
+  ],
+  "takeaway": "Layoffs do not always mean a company is in trouble. Spotify says it is cutting from a position of strength, which is a reminder to read the company's own statement and not only the headline.",
+  "sources": [
+    {
+      "name": "Spotify Form 6-K filed with the SEC (primary)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001639920/000114036126047437/ef20087389_6k.htm"
+    },
+    {
+      "name": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/spotify-cuts-5-percent-of-jobs/"
+    },
+    {
+      "name": "IBTimes UK",
+      "url": "https://www.ibtimes.co.uk/spotify-cut-400-jobs-global-restructuring-1837784"
+    }
+  ]
+}
