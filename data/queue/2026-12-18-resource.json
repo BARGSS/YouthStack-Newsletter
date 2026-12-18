@@ -1,0 +1,20 @@
+{
+  "type": "resource",
+  "date": "2026-12-18",
+  "tag": "Course",
+  "title": "CS50x, Harvard's free introduction to computer science",
+  "summary": "CS50x is Harvard's introductory computer science course, open to anyone through OpenCourseWare. It has eleven weeks of material and a final project, and it does not require any previous programming experience.",
+  "facts": [
+    {"k": "Cost", "v": "Free. The official page says you are welcome to take the course for free. The FAQ describes a free audit option that requires no payment and a free CS50 Certificate."},
+    {"k": "You get", "v": "Eleven weeks of lessons, problem sets and a final project. You need an edX account to submit your work for feedback."},
+    {"k": "Catch", "v": "It is demanding. The FAQ estimates 10 to 20 hours a week for the problem sets alone, plus lectures. A verified certificate, professional certificate and transfer credit are separate paid options."}
+  ],
+  "age": "Age: the FAQ says the course is perhaps best suited for learners ages 12 and up, and younger learners might need help from a parent. No prior course is required.",
+  "url": "https://cs50.harvard.edu/x/",
+  "cta": "Open CS50x",
+  "takeaway": "If you want to build software products yourself, this is a serious free way to learn the basics, but plan for real weekly time or you will stall.",
+  "sources": [
+    {"name": "CS50x (official)", "url": "https://cs50.harvard.edu/x/"},
+    {"name": "CS50x FAQs (official)", "url": "https://cs50.harvard.edu/x/faqs/"}
+  ]
+}
