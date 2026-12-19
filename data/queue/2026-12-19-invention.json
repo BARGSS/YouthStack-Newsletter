@@ -1,0 +1,17 @@
+{
+  "type": "invention",
+  "date": "2026-12-19",
+  "title": "Rice researchers regenerate old cement in about 60 seconds with electrical heating",
+  "summary": "Researchers at Rice University found a way to give waste cement a second life. They heat it with a fast electrical pulse, using a graphite sleeve that reaches about 1,800 degrees Celsius within 10 seconds. After about 60 seconds of heating, the key reactive minerals found in new Portland cement form again, and the material reacts with water once more. In lab tests it reached mortar strength comparable to commercial Portland cement, but only under the conditions tested. Cement production is responsible for roughly 8% of global CO2 emissions, so recycling it matters. The work was published in Energy & Environmental Science and announced on 15 December 2026.",
+  "stats": [
+    {"big": "60 seconds", "label": "heating time to regenerate the cement, in the lab"},
+    {"big": "40%", "label": "less energy than conventional cement, in the team's model"}
+  ],
+  "limits": "The energy, emissions (about 60% lower) and cost (about 35% lower) figures come from modeling at industrial scale, not from a real plant. The tests used hardened cement paste aged more than a year, not real demolition debris. Sand and gravel must be removed first, and results depend on the chemistry of the original waste. The team is exploring commercialization, including a possible startup.",
+  "takeaway": "This is lab research with projected numbers, not a product. For builders it shows that a very old, heavy industry can still be reworked by changing one step of the process.",
+  "sources": [
+    {"name": "Rice University news (primary)", "url": "https://news.rice.edu/news/2026/rice-researchers-give-old-cement-second-life-60-seconds"},
+    {"name": "Interesting Engineering", "url": "https://interestingengineering.com/innovation/demolition-waste-turn-into-reusable-cement"},
+    {"name": "Paper (DOI)", "url": "https://doi.org/10.1039/d6ee05413g"}
+  ]
+}
