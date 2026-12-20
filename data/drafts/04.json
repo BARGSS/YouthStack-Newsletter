@@ -1,0 +1,116 @@
+{
+ "number": 4,
+ "date_label": "20 December 2026",
+ "lede": "Tesla and SpaceX ended their merger talks over price. Harvard's CS50x is a free way to learn programming, and Rice researchers found a way to recycle old cement.",
+ "headline": {
+  "title": "Tesla and SpaceX end merger talks after failing to agree on terms",
+  "summary": "On 7 December 2026 Tesla said in a regulatory filing that it and SpaceX had ended their talks about a possible business combination. Each company had set up a special committee to study it. The filing says the two sides could not agree on terms, including valuation. Tesla dissolved its special committee. SpaceX is valued at about $1.8 trillion and Tesla at about $1.6 trillion, according to CBS News. One analyst quoted by CBS said a merged company would have been worth close to $5 trillion, which would have made it the largest deal in corporate history. Tesla shares fell in early trading on the news. Neither company has said whether talks could restart.",
+  "stats": [
+   {
+    "big": "$1.8T",
+    "label": "SpaceX valuation, approximate"
+   },
+   {
+    "big": "$1.6T",
+    "label": "Tesla valuation, approximate"
+   }
+  ],
+  "takeaway": "Even between two companies run by the same person, a deal needs both sides to agree on price. The talks failed on valuation, which shows that a company's worth is always a negotiation, not a fixed number.",
+  "sources": [
+   {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+   },
+   {
+    "name": "Sophic Capital weekly note (valuations)",
+    "url": "https://sophiccapital.com/december-12-2026-yet-another-tough-week/"
+   }
+  ]
+ },
+ "resource": {
+  "tag": "Course",
+  "title": "CS50x, Harvard's free introduction to computer science",
+  "summary": "CS50x is Harvard's introductory computer science course, open to anyone through OpenCourseWare. It has eleven weeks of material and a final project, and it does not require any previous programming experience.",
+  "facts": [
+   {
+    "k": "Cost",
+    "v": "Free. The official page says you are welcome to take the course for free. The FAQ describes a free audit option that requires no payment and a free CS50 Certificate."
+   },
+   {
+    "k": "You get",
+    "v": "Eleven weeks of lessons, problem sets and a final project. You need an edX account to submit your work for feedback."
+   },
+   {
+    "k": "Catch",
+    "v": "It is demanding. The FAQ estimates 10 to 20 hours a week for the problem sets alone, plus lectures. A verified certificate, professional certificate and transfer credit are separate paid options."
+   }
+  ],
+  "age": "Age: the FAQ says the course is perhaps best suited for learners ages 12 and up, and younger learners might need help from a parent. No prior course is required.",
+  "url": "https://cs50.harvard.edu/x/",
+  "cta": "Open CS50x"
+ },
+ "invention": {
+  "title": "Rice researchers regenerate old cement in about 60 seconds with electrical heating",
+  "summary": "Researchers at Rice University found a way to give waste cement a second life. They heat it with a fast electrical pulse, using a graphite sleeve that reaches about 1,800 degrees Celsius within 10 seconds. After about 60 seconds of heating, the key reactive minerals found in new Portland cement form again, and the material reacts with water once more. In lab tests it reached mortar strength comparable to commercial Portland cement, but only under the conditions tested. Cement production is responsible for roughly 8% of global CO2 emissions, so recycling it matters. The work was published in Energy & Environmental Science and announced on 15 December 2026. Limits: The energy, emissions (about 60% lower) and cost (about 35% lower) figures come from modeling at industrial scale, not from a real plant. The tests used hardened cement paste aged more than a year, not real demolition debris. Sand and gravel must be removed first, and results depend on the chemistry of the original waste. The team is exploring commercialization, including a possible startup.",
+  "stats": [
+   {
+    "big": "60 seconds",
+    "label": "heating time to regenerate the cement, in the lab"
+   },
+   {
+    "big": "40%",
+    "label": "less energy than conventional cement, in the team's model"
+   }
+  ],
+  "takeaway": "This is lab research with projected numbers, not a product. For builders it shows that a very old, heavy industry can still be reworked by changing one step of the process.",
+  "sources": [
+   {
+    "name": "Rice University news (primary)",
+    "url": "https://news.rice.edu/news/2026/rice-researchers-give-old-cement-second-life-60-seconds"
+   },
+   {
+    "name": "Interesting Engineering",
+    "url": "https://interestingengineering.com/innovation/demolition-waste-turn-into-reusable-cement"
+   },
+   {
+    "name": "Paper (DOI)",
+    "url": "https://doi.org/10.1039/d6ee05413g"
+   }
+  ]
+ },
+ "move": [
+  "Read the Tesla filing story in two of the linked sources and write down one fact that only one of them mentions.",
+  "Open CS50x and watch the first lecture, then decide how many hours a week you could really give it.",
+  "Post what you found, or your plan for CS50x, in the YouthStack Discord server."
+ ],
+ "reading": [
+  {
+   "topic": "How money works",
+   "title": "The Little Book of Common Sense Investing",
+   "author": "John C. Bogle",
+   "year": "2007",
+   "why": "The founder of Vanguard explains why low cost index funds beat most people who try to pick winners.",
+   "level": "Medium. Clear but needs some focus."
+  },
+  {
+   "topic": "Managing money",
+   "title": "The Richest Man in Babylon",
+   "author": "George S. Clason",
+   "year": "1926",
+   "why": "Old fashioned parables with a few lasting rules: pay yourself first, spend less than you earn, make savings work.",
+   "level": "Very short and easy. The style is dated."
+  },
+  {
+   "topic": "Brain",
+   "title": "Brainstorm",
+   "author": "Daniel J. Siegel",
+   "year": "2013",
+   "why": "About the teenage brain and why risk taking and strong emotions at your age have real strengths as well as dangers.",
+   "level": "Easy read, written for teens and parents."
+  }
+ ]
+}
