@@ -1,0 +1,16 @@
+{
+  "type": "market",
+  "date": "2026-12-20",
+  "title": "Tesla and SpaceX end merger talks after failing to agree on terms",
+  "summary": "On 7 December 2026 Tesla said in a regulatory filing that it and SpaceX had ended their talks about a possible business combination. Each company had set up a special committee to study it. The filing says the two sides could not agree on terms, including valuation. Tesla dissolved its special committee. SpaceX is valued at about $1.8 trillion and Tesla at about $1.6 trillion, according to CBS News. One analyst quoted by CBS said a merged company would have been worth close to $5 trillion, which would have made it the largest deal in corporate history. Tesla shares fell in early trading on the news. Neither company has said whether talks could restart.",
+  "stats": [
+    {"big": "$1.8T", "label": "SpaceX valuation, approximate"},
+    {"big": "$1.6T", "label": "Tesla valuation, approximate"}
+  ],
+  "takeaway": "Even between two companies run by the same person, a deal needs both sides to agree on price. The talks failed on valuation, which shows that a company's worth is always a negotiation, not a fixed number.",
+  "sources": [
+    {"name": "CBS News", "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"},
+    {"name": "Sophic Capital weekly note (valuations)", "url": "https://sophiccapital.com/december-12-2026-yet-another-tough-week/"}
+  ]
+}
