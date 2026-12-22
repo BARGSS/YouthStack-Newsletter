@@ -20,7 +20,7 @@ payload = {
         "title": f"Open issue {nn}",
         "url": f"{SITE}/issues/{nn}/",
         "description": "A short read for people who build things. Works on phone and desktop, no account needed.",
-        "color": 3823605,
+        "color": 16037402,
         "image": {"url": f"{SITE}/assets/banner-generic.png"},
         "fields": [
             {"name": "Market watch", "value": cut(d["headline"]["title"], 1000), "inline": True},
