@@ -1,0 +1,21 @@
+{
+  "type": "resource",
+  "date": "2026-12-23",
+  "tag": "Course",
+  "title": "freeCodeCamp, free coding lessons and certifications",
+  "summary": "freeCodeCamp is a free, self-paced platform where you learn to code by building projects in your browser or on a phone. It is run by a US nonprofit charity and its code is open source. Its certifications include Responsive Web Design, JavaScript, Python, Relational Databases and Back-End Development and APIs.",
+  "facts": [
+    {"k": "Cost", "v": "Free. The official FAQ says every part is free, including the courses, the projects and the certifications."},
+    {"k": "You get", "v": "Interactive lessons, projects you build step by step, and free certifications. The project repository says each certification needs five required projects and a passing exam."},
+    {"k": "Catch", "v": "It is self-paced, so nobody chases you. The FAQ says each certification takes about 300 hours, though that page dates from 2019 and may be out of date. It also says freeCodeCamp is not a bootcamp or a replacement for a degree, and the site shows donation prompts."}
+  ],
+  "age": "Age: the official terms of service say you must be at least 13 years old.",
+  "url": "https://www.freecodecamp.org/",
+  "cta": "Open freeCodeCamp",
+  "takeaway": "If you want a long, structured and free path to your first working web projects, this is a solid one, but you have to supply the discipline yourself.",
+  "sources": [
+    {"name": "freeCodeCamp about page (official)", "url": "https://www.freecodecamp.org/news/about/"},
+    {"name": "freeCodeCamp terms of service (official)", "url": "https://www.freecodecamp.org/news/terms-of-service/"},
+    {"name": "freeCodeCamp repository on GitHub (official)", "url": "https://github.com/freeCodeCamp/freeCodeCamp"}
+  ]
+}
