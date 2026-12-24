@@ -1,0 +1,16 @@
+{
+  "type": "invention",
+  "date": "2026-12-24",
+  "title": "INTI, a two-seat solar microcar from a Florida startup, goes on sale for $19,950",
+  "summary": "Solar Transport Systems, a small company in Palm Bay, Florida, is selling INTI, a two-seat electric microcar with a solar roof. The Founder's Edition costs $19,950 and is limited to 250 numbered units. The company says the roof can add up to 35 miles of range per day in good sun, and that the included battery gives up to 70 miles. New Atlas reports that the project was started by Julian Field with his son James. Top speed is 25 mph, so it is classed as a low speed vehicle and is legal only on roads posted at 35 mph or less. Test drives run in Florida from 7 to 23 January 2027, and the next delivery window is March 2027.",
+  "stats": [
+    {"big": "$19,950", "label": "price of the Founder's Edition, limited to 250 units"},
+    {"big": "25 mph", "label": "top speed, so it is a low speed vehicle"}
+  ],
+  "limits": "The 35 miles a day and the charging times are company figures, and New Atlas says it saw no independent testing. Solar range will be lower in cloudy places or in shade. Initial sales are Florida only, and low speed vehicle rules vary by state and town. Deliveries are scheduled, not yet made. A reservation costs $100 and is refundable according to the company, but the page also lists a $2,500 initial payment.",
+  "takeaway": "This is a product on sale, not a lab result, and its numbers are still the company's own claims. For builders it is a useful case of a small team picking one narrow niche, short urban trips, instead of trying to replace the normal car.",
+  "sources": [
+    {"name": "Solar Transport Systems INTI (official)", "url": "https://intisolarcar.com/"},
+    {"name": "New Atlas", "url": "https://newatlas.com/automotive/solar-transport-systems-inti/"}
+  ]
+}
