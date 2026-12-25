@@ -153,12 +153,14 @@ def render_archive(issues):
     )
     out = HEAD.format(title="YouthStack, a community for young builders and entrepreneurs", desc="YouthStack is an English language Discord community for young people who build things, learn with Claude Code and AI tools, and connect with other young entrepreneurs. This is its newsletter, YouthStack Weekly.",
                       img=f"{SITE}/assets/banner-generic.png", css=css(), extra=EXTRA_CSS)
-    out += f"""<header class="mast"><div class="wrap"><div class="topbar"><span class="brand">{LOCK} · Archive</span></div>
+    out += f"""<script type="application/ld+json">{{"@context":"https://schema.org","@graph":[{{"@type":"Organization","@id":"https://youthstack.net/#org","name":"YouthStack","url":"https://youthstack.net/","logo":"https://youthstack.net/assets/icon.svg","description":"A Discord community for young builders and entrepreneurs.","sameAs":["https://github.com/BARGSS/youthstack-newsletter","https://discord.gg/MjGzgH5mXA"]}},{{"@type":"WebSite","@id":"https://youthstack.net/#site","name":"YouthStack","alternateName":"YouthStack Weekly","url":"https://youthstack.net/","inLanguage":"en","publisher":{{"@id":"https://youthstack.net/#org"}}}}]}}</script>
+<header class="mast"><div class="wrap"><div class="topbar"><span class="brand">{LOCK} · Archive</span></div>
 <h1>YouthStack<br><span>Weekly</span></h1><p class="lede">Every issue, newest first. Nothing is ever removed.</p></div></header>
 <main class="wrap"><section class="about" aria-labelledby="about-title"><h2 id="about-title">What is YouthStack?</h2>
 <p>YouthStack is a Discord community for young builders and entrepreneurs. Members share what they are building, help each other when they get stuck, and talk about learning with Claude Code and other AI tools.</p>
 <p>The community speaks English and is meant to be international. The long term goal is an international network of young entrepreneurs, built around three ideas:</p>
 <ul><li><strong>Build:</strong> make real projects and show them.</li><li><strong>Learn:</strong> pick up practical skills, from code to business basics.</li><li><strong>Connect:</strong> meet people who are working on their own things.</li></ul>
+<p><a href="https://discord.gg/MjGzgH5mXA">Join YouthStack on Discord</a></p>
 <p>YouthStack Weekly is the community newsletter. A new issue comes out every three days, with free resources, inventions, market news and a short reading list. Issues are prepared with the help of AI, and sources are linked in each one so you can check them.</p></section>
 <section><div class="arch">{rows}</div></section></main>
 <footer><div class="wrap">New issue every three days. Prepared with the help of AI, sources linked in each issue.</div></footer>

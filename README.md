@@ -6,6 +6,8 @@ The long term goal is a network of young entrepreneurs built around three ideas:
 
 This repository is the source of **YouthStack Weekly**, the community newsletter, published at [youthstack.net](https://youthstack.net). A new issue comes out every three days with free resources, inventions, market news and a short reading list. Issues are prepared with the help of AI and link their sources.
 
+Join the community on Discord: <https://discord.gg/MjGzgH5mXA>
+
 The rest of this file explains how the newsletter is put together.
 
 ## YouthStack Weekly
