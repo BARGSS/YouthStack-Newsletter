@@ -1,0 +1,112 @@
+{
+ "number": 5,
+ "date_label": "25 December 2026",
+ "lede": "Commerce.com, the parent of BigCommerce, agreed to a $380 million buyout. freeCodeCamp offers a free path to learn web development, and a Florida startup is selling a solar microcar.",
+ "headline": {
+  "title": "Commerce.com, the parent of BigCommerce, agrees to a $380 million private equity buyout",
+  "summary": "On 23 December 2026 Commerce.com, the parent company of the online store platform BigCommerce, announced that it will be acquired by Haveli Investments, a technology focused private equity firm. Shareholders would get $4.15 per share in cash. That is about 28% above the closing price on 23 December and about 34% above the 90 trading day average price. The deal values the company at about $380 million including debt. The board approved it unanimously. It must still pass a tender offer, where holders of a majority of the voting power agree to sell, and a US antitrust waiting period. Both sides expect to close in the first quarter of 2027, after which the company will be privately held. The company also owns Feedonomics and Makeswift. Haveli says it is committed to the customers who use the company's products.",
+  "stats": [
+   {
+    "big": "$380M",
+    "label": "deal value including debt, approximate"
+   },
+   {
+    "big": "$4.15",
+    "label": "cash offered per share"
+   },
+   {
+    "big": "28%",
+    "label": "premium over the 23 December closing price"
+   }
+  ],
+  "takeaway": "A listed company can be bought out for a price that looks like a win to shareholders, which shows that a public listing is a choice with costs and not a finish line. For builders who sell on a platform like this, it is also a reminder to check how easily you could move your store if the owner or the terms change.",
+  "sources": [
+   {
+    "name": "Commerce.com press release (primary)",
+    "url": "https://investors.bigcommerce.com/news-releases/news-release-details/commerce-be-acquired-haveli-investments-415-share-cash"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://uk.investing.com/news/stock-market-news/haveli-investments-to-acquire-commercecom-in-380m-deal-93CH-5051468"
+   }
+  ]
+ },
+ "resource": {
+  "tag": "Course",
+  "title": "freeCodeCamp, free coding lessons and certifications",
+  "summary": "freeCodeCamp is a free, self-paced platform where you learn to code by building projects in your browser or on a phone. It is run by a US nonprofit charity and its code is open source. Its certifications include Responsive Web Design, JavaScript, Python, Relational Databases and Back-End Development and APIs.",
+  "facts": [
+   {
+    "k": "Cost",
+    "v": "Free. The official FAQ says every part is free, including the courses, the projects and the certifications."
+   },
+   {
+    "k": "You get",
+    "v": "Interactive lessons, projects you build step by step, and free certifications. The project repository says each certification needs five required projects and a passing exam."
+   },
+   {
+    "k": "Catch",
+    "v": "It is self-paced, so nobody chases you. The FAQ says each certification takes about 300 hours, though that page dates from 2019 and may be out of date. It also says freeCodeCamp is not a bootcamp or a replacement for a degree, and the site shows donation prompts."
+   }
+  ],
+  "age": "Age: the official terms of service say you must be at least 13 years old.",
+  "url": "https://www.freecodecamp.org/",
+  "cta": "Open freeCodeCamp"
+ },
+ "invention": {
+  "title": "INTI, a two-seat solar microcar from a Florida startup, goes on sale for $19,950",
+  "summary": "Solar Transport Systems, a small company in Palm Bay, Florida, is selling INTI, a two-seat electric microcar with a solar roof. The Founder's Edition costs $19,950 and is limited to 250 numbered units. The company says the roof can add up to 35 miles of range per day in good sun, and that the included battery gives up to 70 miles. New Atlas reports that the project was started by Julian Field with his son James. Top speed is 25 mph, so it is classed as a low speed vehicle and is legal only on roads posted at 35 mph or less. Test drives run in Florida from 7 to 23 January 2027, and the next delivery window is March 2027. Limits: The 35 miles a day and the charging times are company figures, and New Atlas says it saw no independent testing. Solar range will be lower in cloudy places or in shade. Initial sales are Florida only, and low speed vehicle rules vary by state and town. Deliveries are scheduled, not yet made. A reservation costs $100 and is refundable according to the company, but the page also lists a $2,500 initial payment.",
+  "stats": [
+   {
+    "big": "$19,950",
+    "label": "price of the Founder's Edition, limited to 250 units"
+   },
+   {
+    "big": "25 mph",
+    "label": "top speed, so it is a low speed vehicle"
+   }
+  ],
+  "takeaway": "This is a product on sale, not a lab result, and its numbers are still the company's own claims. For builders it is a useful case of a small team picking one narrow niche, short urban trips, instead of trying to replace the normal car.",
+  "sources": [
+   {
+    "name": "Solar Transport Systems INTI (official)",
+    "url": "https://intisolarcar.com/"
+   },
+   {
+    "name": "New Atlas",
+    "url": "https://newatlas.com/automotive/solar-transport-systems-inti/"
+   }
+  ]
+ },
+ "move": [
+  "Open the Commerce.com press release and write down the price, the premium and the two conditions still needed before the deal closes.",
+  "Start the first freeCodeCamp lesson and note how long it takes you, then decide what weekly time you can honestly give it.",
+  "Post what you found, or your freeCodeCamp plan, in the YouthStack Discord server."
+ ],
+ "reading": [
+  {
+   "topic": "How money works",
+   "title": "A Random Walk Down Wall Street",
+   "author": "Burton G. Malkiel",
+   "year": "1973",
+   "why": "A classic on why markets are hard to beat and how bubbles form. Many updated editions exist.",
+   "level": "Medium to hard. Long."
+  },
+  {
+   "topic": "Managing money",
+   "title": "The Simple Path to Wealth",
+   "author": "JL Collins",
+   "year": "2016",
+   "why": "A plain guide to saving and long term index investing, written as letters to his daughter. Written for a US reader.",
+   "level": "Easy to medium."
+  },
+  {
+   "topic": "Brain",
+   "title": "A Mind for Numbers",
+   "author": "Barbara Oakley",
+   "year": "2014",
+   "why": "Study techniques for maths and science that use how the brain actually learns, such as focused and relaxed thinking.",
+   "level": "Easy read."
+  }
+ ]
+}

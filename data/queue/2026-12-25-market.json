@@ -1,0 +1,16 @@
+{
+  "type": "market",
+  "date": "2026-12-25",
+  "title": "Commerce.com, the parent of BigCommerce, agrees to a $380 million private equity buyout",
+  "summary": "On 23 December 2026 Commerce.com, the parent company of the online store platform BigCommerce, announced that it will be acquired by Haveli Investments, a technology focused private equity firm. Shareholders would get $4.15 per share in cash. That is about 28% above the closing price on 23 December and about 34% above the 90 trading day average price. The deal values the company at about $380 million including debt. The board approved it unanimously. It must still pass a tender offer, where holders of a majority of the voting power agree to sell, and a US antitrust waiting period. Both sides expect to close in the first quarter of 2027, after which the company will be privately held. The company also owns Feedonomics and Makeswift. Haveli says it is committed to the customers who use the company's products.",
+  "stats": [
+    {"big": "$380M", "label": "deal value including debt, approximate"},
+    {"big": "$4.15", "label": "cash offered per share"},
+    {"big": "28%", "label": "premium over the 23 December closing price"}
+  ],
+  "takeaway": "A listed company can be bought out for a price that looks like a win to shareholders, which shows that a public listing is a choice with costs and not a finish line. For builders who sell on a platform like this, it is also a reminder to check how easily you could move your store if the owner or the terms change.",
+  "sources": [
+    {"name": "Commerce.com press release (primary)", "url": "https://investors.bigcommerce.com/news-releases/news-release-details/commerce-be-acquired-haveli-investments-415-share-cash"},
+    {"name": "Investing.com", "url": "https://uk.investing.com/news/stock-market-news/haveli-investments-to-acquire-commercecom-in-380m-deal-93CH-5051468"}
+  ]
+}
