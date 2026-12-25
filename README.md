@@ -1,4 +1,14 @@
-# YouthStack Weekly
+# YouthStack
+
+YouthStack is a Discord community for young builders and entrepreneurs. Members share what they are building, help each other when they get stuck, and talk about learning with Claude Code and other AI tools. The community speaks English and is meant to be international.
+
+The long term goal is a network of young entrepreneurs built around three ideas: **Build** real projects, **Learn** practical skills, **Connect** with people working on their own things.
+
+This repository is the source of **YouthStack Weekly**, the community newsletter, published at [youthstack.net](https://youthstack.net). A new issue comes out every three days with free resources, inventions, market news and a short reading list. Issues are prepared with the help of AI and link their sources.
+
+The rest of this file explains how the newsletter is put together.
+
+## YouthStack Weekly
 
 A newsletter issue every three days. Each issue is a page under `issues/NN/`, the archive is the root page. Nothing is ever deleted.
 
