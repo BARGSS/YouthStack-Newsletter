@@ -1,0 +1,20 @@
+{
+  "type": "resource",
+  "date": "2026-12-26",
+  "tag": "Programme",
+  "title": "GitHub Student Developer Pack, free tools for students",
+  "summary": "The GitHub Student Developer Pack is a bundle of about 50 free offers from GitHub and partners for students. It includes free GitHub Pro and Codespaces while you are a student, plus partner deals such as a JetBrains subscription and Heroku credit. GitHub's docs say students must be at least 13.",
+  "facts": [
+    {"k": "Cost", "v": "Free. The official page describes the offers as free, for example free GitHub Pro while you are a student."},
+    {"k": "You get", "v": "About 50 offers. Examples listed on the page: GitHub Pro, Codespaces, a JetBrains subscription renewed annually, 1Password free for 2 years, and a Heroku credit of $13 per month for 24 months."},
+    {"k": "Catch", "v": "You must prove you are a current student, for example with a school ID, class schedule or enrollment letter. Many offers are time-limited or end when you stop being a student, and the Copilot Student plan has limited chat and agent usage."}
+  ],
+  "age": "Age: GitHub's docs say you must be at least 13 and enrolled in a high school, college, university or homeschool programme.",
+  "url": "https://education.github.com/pack",
+  "cta": "Open the Student Developer Pack",
+  "takeaway": "If you are in school and already build things, this can remove most of your tool costs for a while, but check the end date of each offer before you rely on it.",
+  "sources": [
+    {"name": "GitHub Student Developer Pack (official)", "url": "https://education.github.com/pack"},
+    {"name": "GitHub Docs: apply as a student (official)", "url": "https://docs.github.com/en/education/about-github-education/github-education-for-students/apply-to-github-education-as-a-student"}
+  ]
+}
