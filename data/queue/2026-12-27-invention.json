@@ -1,0 +1,18 @@
+{
+  "type": "invention",
+  "date": "2026-12-27",
+  "title": "A flexible sensor that tells a bend from a stretch from heat, using its hardware instead of software",
+  "summary": "Researchers at Rice University in the US and Sungkyunkwan University in South Korea built a soft sensor from extremely thin layers of silicon embedded in a stretchy material. The sensing elements point in different directions, so the sensor can separate bending, stretching and temperature changes in the hardware itself, instead of leaving software to untangle one mixed signal. Two stacked layers also let it detect the direction of a stretch or bend. The work was published in Science Advances on 2 December 2026, with Raudel Avila of Rice as corresponding author.",
+  "stats": [
+    {"big": "50,000", "label": "cycles of mechanical loading the device kept working through"},
+    {"big": "95%+", "label": "accuracy of an AI model telling 8 objects apart using all three signals, versus about 72% with one mixed signal"},
+    {"big": "98/100", "label": "measurements in which it told a heated metal plate from an unheated one"}
+  ],
+  "limits": "These are lab results from a small set of tests on eight objects and stimuli. The reports say more work is needed, and that AI models can struggle with conditions they have not seen, such as wear, moisture or new objects. There is no real-world deployment yet.",
+  "takeaway": "The idea is simple to state: instead of making software smarter about a messy signal, make the sensor give cleaner signals in the first place. That trade between hardware and software is a useful question for any builder.",
+  "sources": [
+    {"name": "News-Medical (Rice University release, 2 December 2026)", "url": "https://www.news-medical.net/news/20261202/Bioinspired-flexible-sensor-untangles-complex-Tactile-signals-for-soft-robotics-and-wearables.aspx"},
+    {"name": "Knowridge Science Report", "url": "https://knowridge.com/2026/12/a-flexible-sensor-helps-machines-tell-warmth-from-a-stretch/"},
+    {"name": "Science Advances paper, DOI 10.1126/sciadv.aek1093", "url": "https://doi.org/10.1126/sciadv.aek1093"}
+  ]
+}
