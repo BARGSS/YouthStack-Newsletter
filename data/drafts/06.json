@@ -59,7 +59,7 @@
  },
  "invention": {
   "title": "A flexible sensor that tells a bend from a stretch from heat, using its hardware instead of software",
-  "summary": "Researchers at Rice University in the US and Sungkyunkwan University in South Korea built a soft sensor from extremely thin layers of silicon embedded in a stretchy material. The sensing elements point in different directions, so the sensor can separate bending, stretching and temperature changes in the hardware itself, instead of leaving software to untangle one mixed signal. Two stacked layers also let it detect the direction of a stretch or bend. The work was published in Science Advances on 2 December 2026, with Raudel Avila of Rice as corresponding author.",
+  "summary": "Researchers at Rice University in the US and Sungkyunkwan University in South Korea built a soft sensor from extremely thin layers of silicon embedded in a stretchy material. The sensing elements point in different directions, so the sensor can separate bending, stretching and temperature changes in the hardware itself, instead of leaving software to untangle one mixed signal. Two stacked layers also let it detect the direction of a stretch or bend. The work was published in Science Advances on 2 December 2026, with Raudel Avila of Rice as corresponding author. These are lab results from a small set of tests on eight objects and stimuli. The reports say more work is needed, and that AI models can struggle with conditions they have not seen, such as wear, moisture or new objects. There is no real-world deployment yet.",
   "stats": [
    {
     "big": "50,000",
@@ -88,8 +88,7 @@
     "name": "Science Advances paper, DOI 10.1126/sciadv.aek1093",
     "url": "https://doi.org/10.1126/sciadv.aek1093"
    }
-  ],
-  "limits": "These are lab results from a small set of tests on eight objects and stimuli. The reports say more work is needed, and that AI models can struggle with conditions they have not seen, such as wear, moisture or new objects. There is no real-world deployment yet."
+  ]
  },
  "move": [
   "Open the NVIDIA announcement and the senators' letter coverage, and write down one promise Nvidia made and one reason the senators say it is not enough.",
