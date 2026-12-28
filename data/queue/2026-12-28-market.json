@@ -1,0 +1,17 @@
+{
+  "type": "market",
+  "date": "2026-12-28",
+  "title": "Four US senators ask regulators to scrutinise Nvidia's $12.93 billion purchase of Hugging Face",
+  "summary": "Nvidia announced on 3 September 2026 that it will acquire Hugging Face, the platform where developers share AI models and datasets, for about $12.93 billion. About $11.9 billion goes to Hugging Face stockholders, and up to $1 billion is retention equity for employees who join Nvidia. On 20 December, and made public on 21 December, senators Elizabeth Warren, Chuck Schumer, Maria Cantwell and Adam Schiff wrote to the US Justice Department. They asked it to examine the deal closely and to block it if it breaks antitrust law. Their concern is that Nvidia, which they say supplies about 90% of high end data centre GPUs, could steer developers toward its own chips and gain a view of its rivals. Nvidia has promised that Hugging Face will stay open, that Nvidia compute is not required to use it, and that other chip makers will be supported. The senators say these promises are not legally binding. The letter does not announce an enforcement action. The deal is expected to close in the first half of 2027, subject to regulatory approvals. A report says the European Commission confirmed on 21 December that it will review it.",
+  "stats": [
+    {"big": "$12.93B", "label": "announced price of the deal"},
+    {"big": "18M+", "label": "users on Hugging Face, according to the announcement coverage"},
+    {"big": "3M+", "label": "models hosted on the platform, according to the announcement coverage"}
+  ],
+  "takeaway": "Many young builders rely on shared platforms they do not control. This story is a useful reminder to know which of your tools depend on one owner, and to keep a plan for moving if the terms change.",
+  "sources": [
+    {"name": "NVIDIA announcement, 3 September 2026 (primary)", "url": "https://blogs.nvidia.com/blog/2026/09/03/nvidia-to-acquire-hugging-face/"},
+    {"name": "Unite.AI, on the senators' letter", "url": "https://www.unite.ai/democratic-senators-urge-doj-to-scrutinize-nvidias-hugging-face-deal/"},
+    {"name": "Dealroom, on the senators' letter and the EU review", "url": "https://dealroom.co/news/184224-senators-urge-doj-to-scrutinise-nvidia-s-13b-hugging-face-deal/"}
+  ]
+}
