@@ -103,7 +103,7 @@ def render_issue(d, draft=False):
     nn = f"{n:02d}"
     h, r, inv = d["headline"], d["resource"], d["invention"]
     title = f"YouthStack Weekly issue {nn}"
-    out = HEAD.format(title=e(title), desc=e(d["lede"]), img=f"{SITE}/assets/banner-generic.png",
+    out = HEAD.format(title=e(title), desc=e(d["lede"]), img=f"{SITE}/assets/banner-weekly-black.png",
                       css=css(), extra=EXTRA_CSS)
     if draft:
         out = out.replace("<head>", '<head>\n<meta name="robots" content="noindex,nofollow">', 1)
@@ -152,7 +152,7 @@ def render_archive(issues):
         for i in issues
     )
     out = HEAD.format(title="YouthStack, a community for young builders and entrepreneurs", desc="YouthStack is a Discord community where young entrepreneurs talk about what they are building, learn, and find projects and people to work with. This is its newsletter, YouthStack Weekly.",
-                      img=f"{SITE}/assets/banner-generic.png", css=css(), extra=EXTRA_CSS)
+                      img=f"{SITE}/assets/banner-weekly-black.png", css=css(), extra=EXTRA_CSS)
     out += f"""<script type="application/ld+json">{{"@context":"https://schema.org","@graph":[{{"@type":"Organization","@id":"https://youthstack.net/#org","name":"YouthStack","url":"https://youthstack.net/","logo":"https://youthstack.net/assets/icon.svg","description":"A Discord community where young entrepreneurs talk about what they are building, learn, and find projects and people to work with.","sameAs":["https://github.com/BARGSS/youthstack-newsletter","https://discord.gg/MjGzgH5mXA"]}},{{"@type":"WebSite","@id":"https://youthstack.net/#site","name":"YouthStack","alternateName":"YouthStack Weekly","url":"https://youthstack.net/","inLanguage":"en","publisher":{{"@id":"https://youthstack.net/#org"}}}}]}}</script>
 <header class="mast"><div class="wrap"><div class="topbar"><span class="brand">{LOCK} · Archive</span></div>
 <h1>YouthStack<br><span>Weekly</span></h1><p class="lede">Every issue, newest first. Nothing is ever removed.</p></div></header>
