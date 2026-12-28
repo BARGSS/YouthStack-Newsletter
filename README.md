@@ -6,11 +6,13 @@ The long term goal is a network of young entrepreneurs built around three ideas:
 
 Join the community on Discord: <https://discord.gg/MjGzgH5mXA>
 
-This repository is the source of **YouthStack Weekly**, the community newsletter, published at [youthstack.net](https://youthstack.net). A new issue comes out every three days with free resources, inventions, market news and a short reading list. Issues are prepared with the help of AI and link their sources.
+This repository is the source of **YouthStack Drop**, the community newsletter, published at [youthstack.net](https://youthstack.net). A new issue comes out every three days with free resources, inventions, market news and a short reading list. Issues are prepared with the help of AI and link their sources.
 
 The rest of this file explains how the newsletter is put together.
 
-## YouthStack Weekly
+## YouthStack Drop (formerly YouthStack Weekly)
+
+The newsletter was renamed from YouthStack Weekly to YouthStack Drop on 2026-12-28. Use the new name everywhere in drafts, messages and pages. Issue addresses and the repository name stay as they are.
 
 A newsletter issue every three days. Each issue is a page under `issues/NN/`, the archive is the root page. Nothing is ever deleted.
 

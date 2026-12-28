@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>YouthStack Weekly issue 06</title>
+<title>YouthStack Drop issue 06</title>
 <meta name="description" content="Four US senators have asked regulators to look closely at Nvidia&#x27;s $12.93 billion purchase of Hugging Face. GitHub gives students a free tool bundle, and researchers built a sensor that sorts its signals in hardware.">
-<meta property="og:title" content="YouthStack Weekly issue 06">
+<meta property="og:title" content="YouthStack Drop issue 06">
 <meta property="og:description" content="Four US senators have asked regulators to look closely at Nvidia&#x27;s $12.93 billion purchase of Hugging Face. GitHub gives students a free tool bundle, and researchers built a sensor that sorts its signals in hardware.">
 <meta property="og:type" content="article">
-<meta property="og:image" content="https://youthstack.net/assets/banner-generic.png">
+<meta property="og:image" content="https://youthstack.net/assets/banner-drop.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B0B0D">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
@@ -159,6 +159,20 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:14px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 
+.sitetop{background:#0B0B0D;font-family:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;font-size:17px;line-height:1.55;color:#ECEAE3}
+.sitetop .sw{max-width:1120px;margin:0 auto;padding:10px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.sitetop a{color:inherit}
+.sitetop .slogo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 22px "Bricolage Grotesque","Segoe UI",system-ui,sans-serif;min-height:44px}
+.sitetop .slogo svg{width:30px;height:26px}
+.sitetop nav{display:flex;flex-wrap:wrap;align-items:center;gap:2px}
+.sitetop nav a.sl{text-decoration:none;padding:10px 12px;min-height:44px;display:flex;align-items:center;position:relative;font-size:16px}
+.sitetop nav a.sl:hover{color:#F4B61A}
+.sitetop nav a.sl[aria-current=page]::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:3px;background:#F4B61A;border-radius:2px}
+.sitetop .sbtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin-left:6px;padding:10px 20px;border-radius:999px;font:600 16px "IBM Plex Sans","Segoe UI",system-ui,sans-serif;text-decoration:none;background:#F4B61A;color:#0B0B0D}
+.sitetop .sbtn:hover{filter:brightness(1.1)}
+.sitetop a:focus-visible{outline:3px solid #F4B61A;outline-offset:3px;border-radius:6px}
+.mast .wrap{padding-top:14px}
+
 .stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
 .stat-row .stat b{font-size:clamp(1.6rem,4vw,2.3rem)}
 .srcs{font-size:14px;color:var(--muted);margin-top:12px}
@@ -181,9 +195,9 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:14px}
 </style>
 </head>
 <body>
-<header class="mast"><div class="wrap">
-  <div class="topbar"><span class="brand"><a class="lock" href="/" aria-label="YouthStack, home page"><svg viewBox="0 0 100 87" aria-hidden="true" style="height:1.9em;width:auto"><g fill="#F4B61A" stroke="#F4B61A" stroke-width="1.6" stroke-linejoin="round"><polygon points="6.7,19.2 49.4,4.9 93.3,19.2 93.3,25.6 49.4,39.1 6.7,25.6"/><polygon points="6.7,38.5 16,33.6 49.4,44.2 84,34.4 93.3,37.4 93.3,47.4 49.4,60.9 6.7,47.4"/><polygon points="6.7,57.7 14.1,54.9 49.4,66 84.6,55.8 93.3,59 93.3,66 49.4,81.4 6.7,66.7"/></g></svg><img src="/assets/wordmark-dark.png" alt="YouthStack" width="142" height="28"></a> · Issue 06 · 28 December 2026</span><a href="../../" style="color:#B8B6AE">All issues</a></div>
-  <h1>YouthStack<br><span>Weekly</span></h1>
+<header class="sitetop"><div class="sw"><a class="slogo" href="/" aria-label="YouthStack home"><svg viewBox="0 0 100 87" aria-hidden="true"><g fill="#F4B61A" stroke="#F4B61A" stroke-width="1.6" stroke-linejoin="round"><polygon points="6.7,19.2 49.4,4.9 93.3,19.2 93.3,25.6 49.4,39.1 6.7,25.6"/><polygon points="6.7,38.5 16,33.6 49.4,44.2 84,34.4 93.3,37.4 93.3,47.4 49.4,60.9 6.7,47.4"/><polygon points="6.7,57.7 14.1,54.9 49.4,66 84.6,55.8 93.3,59 93.3,66 49.4,81.4 6.7,66.7"/></g></svg>YouthStack</a><nav aria-label="Main"><a class="sl" href="/">Home</a><a class="sl" href="/builds/">Builds</a><a class="sl" href="/members/">Members</a><a class="sl" href="/newsletter/" aria-current="page">Newsletter</a><a class="sbtn" href="/join/">Join the Discord</a></nav></div></header><header class="mast"><div class="wrap">
+  <div class="topbar"><span class="brand">Issue 06 · 28 December 2026</span><a href="/newsletter/" style="color:#B8B6AE">All issues</a></div>
+  <h1>YouthStack<br><span>Drop</span></h1>
   <p class="lede">Four US senators have asked regulators to look closely at Nvidia&#x27;s $12.93 billion purchase of Hugging Face. GitHub gives students a free tool bundle, and researchers built a sensor that sorts its signals in hardware.</p>
   <nav class="nav" aria-label="Sections"><a href="#market">Market watch</a><a href="#resource">Free resource</a><a href="#invention">Invention</a><a href="#reading">Reading list</a><a href="#move">This week's move</a></nav>
 </div></header>
@@ -211,5 +225,5 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:14px}
   <section><div class="sources"><b>How this issue was made</b>
     <p style="margin-top:8px">This issue was prepared with the help of AI and reviewed by the YouthStack team before it went out. Some mistakes could still be left in it. Every fact links to a source, so please open the links and check them yourself. Nothing here is financial or medical advice.</p></div></section>
 </main>
-<footer><div class="wrap"><a href="../../">All issues</a> · YouthStack Weekly, issue 06</div></footer>
+<footer><div class="wrap"><a href="/newsletter/">All issues</a> · YouthStack Drop, issue 06</div></footer>
 </body></html>

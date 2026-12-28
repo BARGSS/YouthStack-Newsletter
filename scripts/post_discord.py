@@ -13,15 +13,15 @@ d = json.load(open(sys.argv[1], encoding="utf-8"))
 nn = f"{int(d['number']):02d}"
 cut = lambda s, n: s if len(s) <= n else s[: n - 3].rstrip() + "..."
 payload = {
-    "username": "YouthStack Weekly",
+    "username": "YouthStack Drop",
     "allowed_mentions": {"parse": []},
-    "content": f"**New issue of YouthStack Weekly.** {cut(d['lede'], 300)}",
+    "content": f"**New issue of YouthStack Drop.** {cut(d['lede'], 300)}",
     "embeds": [{
         "title": f"Open issue {nn}",
         "url": f"{SITE}/issues/{nn}/",
         "description": "A short read for people who build things. Works on phone and desktop, no account needed.",
         "color": 16037402,
-        "image": {"url": f"{SITE}/assets/banner-weekly-black.png"},
+        "image": {"url": f"{SITE}/assets/banner-drop.png"},
         "fields": [
             {"name": "Market watch", "value": cut(d["headline"]["title"], 1000), "inline": True},
             {"name": "Free resource", "value": cut(d["resource"]["title"], 1000), "inline": True},
@@ -32,6 +32,6 @@ payload = {
         "footer": {"text": "Prepared with AI and reviewed by the YouthStack team. Some mistakes could still be left. Sources are linked, check them yourself."},
     }],
 }
-req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers={"Content-Type": "application/json", "User-Agent": "YouthStackWeekly/1.0"})
+req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers={"Content-Type": "application/json", "User-Agent": "YouthStackDrop/1.0"})
 with urllib.request.urlopen(req, timeout=30) as r:
     print("Discord answered", r.status)
