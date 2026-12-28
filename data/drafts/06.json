@@ -1,0 +1,125 @@
+{
+ "number": 6,
+ "date_label": "28 December 2026",
+ "lede": "Four US senators have asked regulators to look closely at Nvidia's $12.93 billion purchase of Hugging Face. GitHub gives students a free tool bundle, and researchers built a sensor that sorts its signals in hardware.",
+ "headline": {
+  "title": "Four US senators ask regulators to scrutinise Nvidia's $12.93 billion purchase of Hugging Face",
+  "summary": "Nvidia announced on 3 September 2026 that it will acquire Hugging Face, the platform where developers share AI models and datasets, for about $12.93 billion. About $11.9 billion goes to Hugging Face stockholders, and up to $1 billion is retention equity for employees who join Nvidia. On 20 December, and made public on 21 December, senators Elizabeth Warren, Chuck Schumer, Maria Cantwell and Adam Schiff wrote to the US Justice Department. They asked it to examine the deal closely and to block it if it breaks antitrust law. Their concern is that Nvidia, which they say supplies about 90% of high end data centre GPUs, could steer developers toward its own chips and gain a view of its rivals. Nvidia has promised that Hugging Face will stay open, that Nvidia compute is not required to use it, and that other chip makers will be supported. The senators say these promises are not legally binding. The letter does not announce an enforcement action. The deal is expected to close in the first half of 2027, subject to regulatory approvals. A report says the European Commission confirmed on 21 December that it will review it.",
+  "stats": [
+   {
+    "big": "$12.93B",
+    "label": "announced price of the deal"
+   },
+   {
+    "big": "18M+",
+    "label": "users on Hugging Face, according to the announcement coverage"
+   },
+   {
+    "big": "3M+",
+    "label": "models hosted on the platform, according to the announcement coverage"
+   }
+  ],
+  "takeaway": "Many young builders rely on shared platforms they do not control. This story is a useful reminder to know which of your tools depend on one owner, and to keep a plan for moving if the terms change.",
+  "sources": [
+   {
+    "name": "NVIDIA announcement, 3 September 2026 (primary)",
+    "url": "https://blogs.nvidia.com/blog/2026/09/03/nvidia-to-acquire-hugging-face/"
+   },
+   {
+    "name": "Unite.AI, on the senators' letter",
+    "url": "https://www.unite.ai/democratic-senators-urge-doj-to-scrutinize-nvidias-hugging-face-deal/"
+   },
+   {
+    "name": "Dealroom, on the senators' letter and the EU review",
+    "url": "https://dealroom.co/news/184224-senators-urge-doj-to-scrutinise-nvidia-s-13b-hugging-face-deal/"
+   }
+  ]
+ },
+ "resource": {
+  "tag": "Programme",
+  "title": "GitHub Student Developer Pack, free tools for students",
+  "summary": "The GitHub Student Developer Pack is a bundle of about 50 free offers from GitHub and partners for students. It includes free GitHub Pro and Codespaces while you are a student, plus partner deals such as a JetBrains subscription and Heroku credit. GitHub's docs say students must be at least 13.",
+  "facts": [
+   {
+    "k": "Cost",
+    "v": "Free. The official page describes the offers as free, for example free GitHub Pro while you are a student."
+   },
+   {
+    "k": "You get",
+    "v": "About 50 offers. Examples listed on the page: GitHub Pro, Codespaces, a JetBrains subscription renewed annually, 1Password free for 2 years, and a Heroku credit of $13 per month for 24 months."
+   },
+   {
+    "k": "Catch",
+    "v": "You must prove you are a current student, for example with a school ID, class schedule or enrollment letter. Many offers are time-limited or end when you stop being a student, and the Copilot Student plan has limited chat and agent usage."
+   }
+  ],
+  "age": "Age: GitHub's docs say you must be at least 13 and enrolled in a high school, college, university or homeschool programme.",
+  "url": "https://education.github.com/pack",
+  "cta": "Open the Student Developer Pack"
+ },
+ "invention": {
+  "title": "A flexible sensor that tells a bend from a stretch from heat, using its hardware instead of software",
+  "summary": "Researchers at Rice University in the US and Sungkyunkwan University in South Korea built a soft sensor from extremely thin layers of silicon embedded in a stretchy material. The sensing elements point in different directions, so the sensor can separate bending, stretching and temperature changes in the hardware itself, instead of leaving software to untangle one mixed signal. Two stacked layers also let it detect the direction of a stretch or bend. The work was published in Science Advances on 2 December 2026, with Raudel Avila of Rice as corresponding author.",
+  "stats": [
+   {
+    "big": "50,000",
+    "label": "cycles of mechanical loading the device kept working through"
+   },
+   {
+    "big": "95%+",
+    "label": "accuracy of an AI model telling 8 objects apart using all three signals, versus about 72% with one mixed signal"
+   },
+   {
+    "big": "98/100",
+    "label": "measurements in which it told a heated metal plate from an unheated one"
+   }
+  ],
+  "takeaway": "The idea is simple to state: instead of making software smarter about a messy signal, make the sensor give cleaner signals in the first place. That trade between hardware and software is a useful question for any builder.",
+  "sources": [
+   {
+    "name": "News-Medical (Rice University release, 2 December 2026)",
+    "url": "https://www.news-medical.net/news/20261202/Bioinspired-flexible-sensor-untangles-complex-Tactile-signals-for-soft-robotics-and-wearables.aspx"
+   },
+   {
+    "name": "Knowridge Science Report",
+    "url": "https://knowridge.com/2026/12/a-flexible-sensor-helps-machines-tell-warmth-from-a-stretch/"
+   },
+   {
+    "name": "Science Advances paper, DOI 10.1126/sciadv.aek1093",
+    "url": "https://doi.org/10.1126/sciadv.aek1093"
+   }
+  ],
+  "limits": "These are lab results from a small set of tests on eight objects and stimuli. The reports say more work is needed, and that AI models can struggle with conditions they have not seen, such as wear, moisture or new objects. There is no real-world deployment yet."
+ },
+ "move": [
+  "Open the NVIDIA announcement and the senators' letter coverage, and write down one promise Nvidia made and one reason the senators say it is not enough.",
+  "List the three online tools or platforms your own project depends on most, and note what you would do if one changed its terms.",
+  "Post your list, or one thing you learned from the Student Developer Pack, in the YouthStack Discord server."
+ ],
+ "reading": [
+  {
+   "topic": "How money works",
+   "title": "The Intelligent Investor",
+   "author": "Benjamin Graham",
+   "year": "1949",
+   "why": "The classic that shaped value investing. Heavy going, so start with chapters 1, 8 and 20.",
+   "level": "Hard. For when you are ready."
+  },
+  {
+   "topic": "Managing money",
+   "title": "Your Money or Your Life",
+   "author": "Vicki Robin and Joe Dominguez",
+   "year": "1992",
+   "why": "Looks at money as time of your life spent earning it. Good for thinking about what you really want to spend on.",
+   "level": "Easy to medium."
+  },
+  {
+   "topic": "Brain",
+   "title": "Mindset",
+   "author": "Carol S. Dweck",
+   "year": "2006",
+   "why": "The case that believing you can improve changes how you handle failure. Later research shows smaller effects than first claimed, so take it as a useful lens, not a law.",
+   "level": "Easy read."
+  }
+ ]
+}
