@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Post a new issue to Discord through a webhook. Usage: post_discord.py data/issues/NN.json
-Needs env DISCORD_WEBHOOK_URL (a repository secret). Exits 0 quietly if it is missing."""
-import json, os, sys, urllib.request
+Needs env DISCORD_WEBHOOK_URL (a repository secret). Exits 0 quietly if it is missing.
+
+Edit mode: post_discord.py data/issues/NN.json --edit MESSAGE_ID
+Rewrites one existing message of this webhook with the current banner, name and text. An edit does not notify anyone.
+The webhook URL is never printed."""
+import json, os, re, sys, urllib.request, urllib.error
 
 SITE = "https://youthstack.net"
 url = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
@@ -32,6 +36,24 @@ payload = {
         "footer": {"text": "Prepared with AI and reviewed by the YouthStack team. Some mistakes could still be left. Sources are linked, check them yourself."},
     }],
 }
-req = urllib.request.Request(url, data=json.dumps(payload).encode(), headers={"Content-Type": "application/json", "User-Agent": "YouthStackDrop/1.0"})
-with urllib.request.urlopen(req, timeout=30) as r:
-    print("Discord answered", r.status)
+edit_id = None
+if len(sys.argv) > 2:
+    if len(sys.argv) != 4 or sys.argv[2] != "--edit" or not re.fullmatch(r"\d{15,25}", sys.argv[3]):
+        print("Usage: post_discord.py data/issues/NN.json [--edit MESSAGE_ID]")
+        sys.exit(1)
+    edit_id = sys.argv[3]
+
+base = url.split("?")[0].rstrip("/")
+if edit_id:
+    target, method = f"{base}/messages/{edit_id}", "PATCH"
+    payload.pop("username", None)
+else:
+    target, method = f"{base}?wait=true", "POST"
+req = urllib.request.Request(target, data=json.dumps(payload).encode(), method=method, headers={"Content-Type": "application/json", "User-Agent": "YouthStackDrop/1.0"})
+try:
+    with urllib.request.urlopen(req, timeout=30) as r:
+        body = json.loads(r.read() or b"{}")
+        print("Discord answered", r.status, "message id", body.get("id", "unknown"))
+except urllib.error.HTTPError as err:
+    print("Discord refused the request, HTTP", err.code)
+    sys.exit(1)

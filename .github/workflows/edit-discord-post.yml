@@ -1,0 +1,25 @@
+name: Edit one Discord post
+# One-off, manual. Rewrites a single existing message sent by this repository's webhook
+# so it shows the current banner and name. Editing does not notify anyone.
+on:
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "Issue number, for example 06"
+        required: true
+      message_id:
+        description: "Discord message ID of the post to edit (digits only)"
+        required: true
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Edit the message
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          ISSUE: ${{ inputs.issue }}
+          MESSAGE_ID: ${{ inputs.message_id }}
+        run: |
+          case "$ISSUE" in [0-9][0-9]) ;; *) echo "Issue must be two digits"; exit 1;; esac
+          python3 scripts/post_discord.py "data/issues/${ISSUE}.json" --edit "$MESSAGE_ID"
