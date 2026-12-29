@@ -1,0 +1,19 @@
+{
+  "type": "resource",
+  "date": "2026-12-29",
+  "tag": "Course",
+  "title": "MIT OpenCourseWare, free materials from MIT courses",
+  "summary": "MIT OpenCourseWare is a free and open collection of material from thousands of MIT courses. The official page says it covers the entire MIT curriculum and lists more than 2,500 courses. You can read and download the materials without creating an account.",
+  "facts": [
+    {"k": "Cost", "v": "Free. No account is required and there are no start or end dates."},
+    {"k": "You get", "v": "Course material from over 2,500 MIT courses, which you can download. You may reuse and remix it under a Creative Commons BY-NC-SA 4.0 licence, if you credit MIT OpenCourseWare."},
+    {"k": "Catch", "v": "MIT does not offer credit or certification to OCW users. It is self study material, not a live class, and there is no teacher to answer your questions."}
+  ],
+  "age": "Age: the official page states no age limit.",
+  "url": "https://ocw.mit.edu/about/",
+  "cta": "Open MIT OpenCourseWare",
+  "takeaway": "If you need one specific skill for your project, such as statistics or entrepreneurship, you can study it from real university material at no cost, but you must keep yourself on track.",
+  "sources": [
+    {"name": "MIT OpenCourseWare, About (official)", "url": "https://ocw.mit.edu/about/"}
+  ]
+}
