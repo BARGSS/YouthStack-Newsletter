@@ -1,0 +1,18 @@
+{
+  "type": "invention",
+  "date": "2026-12-30",
+  "title": "Battery noodles: a swallowable battery that powers an implant for about a day, then dissolves",
+  "summary": "Researchers at Fudan University in China report an \"eat-to-power\" idea for medical implants. Instead of surgery to replace a bulky battery, a patient would swallow a thin, noodle shaped, biodegradable battery made from a zinc and gold system that generates electricity from fluids in the digestive tract. A magnet guides it to the implanted device, where it connects and powers it. When it is spent it detaches and degrades, and a new one can be swallowed. The work was published in the journal Science, with a related Perspective by Bozhi Tian of the University of Chicago and Zhe Cheng.",
+  "stats": [
+    {"big": "96%", "label": "targeting accuracy reported, for the noodle reaching its device"},
+    {"big": "24 hours", "label": "approximate time it powered a wireless data transmitter in rodent and pig models"},
+    {"big": "5 cm", "label": "approximate length, about 1 mm wide, according to Gizmodo"}
+  ],
+  "limits": "This was tested in animals (rats and pigs), not in people. The Perspective says more work is needed on how well the magnetic docking holds up over repeated attach and detach cycles, on possible injury to the gut lining, and on the cumulative effect of the materials on nearby tissue. An independent researcher quoted by Gizmodo says long term evidence is needed on how the materials are processed and eliminated.",
+  "takeaway": "The clever part is not a better battery but a different delivery model: power as something you take when needed, like a pill. It is a reminder that reframing how a product is supplied can matter as much as improving the product itself.",
+  "sources": [
+    {"name": "EurekAlert, AAAS news release, 17 December 2026", "url": "https://www.eurekalert.org/news-releases/1155718"},
+    {"name": "Gizmodo, 28 December 2026", "url": "https://gizmodo.com/scientists-created-noodle-shaped-batteries-yes-you-can-eat-them-2000857330"},
+    {"name": "Science paper, DOI 10.1126/science.aec8672", "url": "https://doi.org/10.1126/science.aec8672"}
+  ]
+}
