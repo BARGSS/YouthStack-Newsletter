@@ -1,0 +1,16 @@
+{
+  "type": "market",
+  "date": "2026-12-31",
+  "title": "2026 is the biggest year for startup funding on record, with over $800 billion raised",
+  "summary": "Crunchbase published its year-end count on 28 December 2026. It says global startup funding, from seed to growth stage, was well over $800 billion, the highest annual total on record. Crunchbase calls OpenAI's $122 billion round in March the largest single startup investment ever. It also reports that SpaceX's purchase of Cursor at a $60 billion valuation is the priciest acquisition of a private, venture backed startup so far, and that Anthropic raised $91.6 billion in its November IPO, the largest IPO fundraise on record. Funding to AI companies passed $600 billion, more than double the previous high set in 2025. Early stage rounds also grew: through mid December there were 429 seed and early stage rounds of $100 million or more, against 221 in 2025. A second outlet notes that the headline total is concentrated in a few companies, with at least 30 Series A to C rounds of $1 billion or more adding up to over $93 billion.",
+  "stats": [
+    {"big": "$800B+", "label": "global startup funding in 2026, a record, per Crunchbase"},
+    {"big": "$122B", "label": "OpenAI's round in March, the largest startup investment ever"},
+    {"big": "429", "label": "seed and early stage rounds of $100M or more through mid December, against 221 in 2025"}
+  ],
+  "takeaway": "A record total does not mean money is easy to get. A small number of very large rounds drives the headline, so most founders still compete for a much smaller pool and should focus on real customers before capital.",
+  "sources": [
+    {"name": "Crunchbase News, 28 December 2026 (primary data source)", "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/"},
+    {"name": "Value Add VC, 28 December 2026, citing Crunchbase", "url": "https://valueaddvc.com/pulse/startup-funding-800b-record-2026-openai-122b-crunchbase"}
+  ]
+}
