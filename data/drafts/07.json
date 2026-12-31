@@ -1,0 +1,120 @@
+{
+ "number": 7,
+ "date_label": "31 December 2026",
+ "lede": "2026 is the biggest year on record for startup funding, but most of the money sits in a few huge rounds. MIT shares its course material free, and researchers have designed a battery you swallow.",
+ "headline": {
+  "title": "2026 is the biggest year for startup funding on record, with over $800 billion raised",
+  "summary": "Crunchbase published its year-end count on 28 December 2026. It says global startup funding, from seed to growth stage, was well over $800 billion, the highest annual total on record. Crunchbase calls OpenAI's $122 billion round in March the largest single startup investment ever. It also reports that SpaceX's purchase of Cursor at a $60 billion valuation is the priciest acquisition of a private, venture backed startup so far, and that Anthropic raised $91.6 billion in its November IPO, the largest IPO fundraise on record. Funding to AI companies passed $600 billion, more than double the previous high set in 2025. Early stage rounds also grew: through mid December there were 429 seed and early stage rounds of $100 million or more, against 221 in 2025. A second outlet notes that the headline total is concentrated in a few companies, with at least 30 Series A to C rounds of $1 billion or more adding up to over $93 billion.",
+  "stats": [
+   {
+    "big": "$800B+",
+    "label": "global startup funding in 2026, a record, per Crunchbase"
+   },
+   {
+    "big": "$122B",
+    "label": "OpenAI's round in March, the largest startup investment ever"
+   },
+   {
+    "big": "429",
+    "label": "seed and early stage rounds of $100M or more through mid December, against 221 in 2025"
+   }
+  ],
+  "takeaway": "A record total does not mean money is easy to get. A small number of very large rounds drives the headline, so most founders still compete for a much smaller pool and should focus on real customers before capital.",
+  "sources": [
+   {
+    "name": "Crunchbase News, 28 December 2026 (primary data source)",
+    "url": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/"
+   },
+   {
+    "name": "Value Add VC, 28 December 2026, citing Crunchbase",
+    "url": "https://valueaddvc.com/pulse/startup-funding-800b-record-2026-openai-122b-crunchbase"
+   }
+  ]
+ },
+ "resource": {
+  "tag": "Course",
+  "title": "MIT OpenCourseWare, free materials from MIT courses",
+  "summary": "MIT OpenCourseWare is a free and open collection of material from thousands of MIT courses. The official page says it covers the entire MIT curriculum and lists more than 2,500 courses. You can read and download the materials without creating an account.",
+  "facts": [
+   {
+    "k": "Cost",
+    "v": "Free. No account is required and there are no start or end dates."
+   },
+   {
+    "k": "You get",
+    "v": "Course material from over 2,500 MIT courses, which you can download. You may reuse and remix it under a Creative Commons BY-NC-SA 4.0 licence, if you credit MIT OpenCourseWare."
+   },
+   {
+    "k": "Catch",
+    "v": "MIT does not offer credit or certification to OCW users. It is self study material, not a live class, and there is no teacher to answer your questions."
+   }
+  ],
+  "age": "Age: the official page states no age limit.",
+  "url": "https://ocw.mit.edu/about/",
+  "cta": "Open MIT OpenCourseWare"
+ },
+ "invention": {
+  "title": "Battery noodles: a swallowable battery that powers an implant for about a day, then dissolves",
+  "summary": "Researchers at Fudan University in China report an \"eat-to-power\" idea for medical implants. Instead of surgery to replace a bulky battery, a patient would swallow a thin, noodle shaped, biodegradable battery made from a zinc and gold system that generates electricity from fluids in the digestive tract. A magnet guides it to the implanted device, where it connects and powers it. When it is spent it detaches and degrades, and a new one can be swallowed. The work was published in the journal Science, with a related Perspective by Bozhi Tian of the University of Chicago and Zhe Cheng. This was tested in animals (rats and pigs), not in people. The Perspective says more work is needed on how well the magnetic docking holds up over repeated attach and detach cycles, on possible injury to the gut lining, and on the cumulative effect of the materials on nearby tissue. An independent researcher quoted by Gizmodo says long term evidence is needed on how the materials are processed and eliminated.",
+  "stats": [
+   {
+    "big": "96%",
+    "label": "targeting accuracy reported, for the noodle reaching its device"
+   },
+   {
+    "big": "24 hours",
+    "label": "approximate time it powered a wireless data transmitter in rodent and pig models"
+   },
+   {
+    "big": "5 cm",
+    "label": "approximate length, about 1 mm wide, according to Gizmodo"
+   }
+  ],
+  "takeaway": "The clever part is not a better battery but a different delivery model: power as something you take when needed, like a pill. It is a reminder that reframing how a product is supplied can matter as much as improving the product itself.",
+  "sources": [
+   {
+    "name": "EurekAlert, AAAS news release, 17 December 2026",
+    "url": "https://www.eurekalert.org/news-releases/1155718"
+   },
+   {
+    "name": "Gizmodo, 28 December 2026",
+    "url": "https://gizmodo.com/scientists-created-noodle-shaped-batteries-yes-you-can-eat-them-2000857330"
+   },
+   {
+    "name": "Science paper, DOI 10.1126/science.aec8672",
+    "url": "https://doi.org/10.1126/science.aec8672"
+   }
+  ]
+ },
+ "move": [
+  "Open the Crunchbase report and write down one number that surprised you, and one reason it may not describe a founder like you.",
+  "Pick one skill your project needs and find a matching course on MIT OpenCourseWare, then study the first lesson.",
+  "Post the number you picked and the course you chose in the YouthStack Discord server."
+ ],
+ "reading": [
+  {
+   "topic": "How money works",
+   "title": "Naked Economics",
+   "author": "Charles Wheelan",
+   "year": "2002",
+   "why": "Explains how prices, trade, banks and economies work, in plain language and with humour. It has been updated since the first edition. Wheelan's views are a mainstream market-economics view, so read it as one explanation, not the only one.",
+   "level": "Easy to medium. No maths needed."
+  },
+  {
+   "topic": "Managing money",
+   "title": "The Total Money Makeover",
+   "author": "Dave Ramsey",
+   "year": "2003",
+   "why": "A step by step plan to get out of debt and build savings. It is US centred and its rules are strict, and some experts disagree with parts of it, such as its view on credit and investing returns. Useful as a starting plan, not as the only opinion.",
+   "level": "Easy read. US centred and debated."
+  },
+  {
+   "topic": "Brain",
+   "title": "Thinking, Fast and Slow",
+   "author": "Daniel Kahneman",
+   "year": "2011",
+   "why": "How quick intuition and slow reasoning both make predictable mistakes, including with money and risk. Some studies cited in the book have since been questioned.",
+   "level": "Hard but rewarding. Read a chapter at a time."
+  }
+ ]
+}
