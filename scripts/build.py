@@ -157,7 +157,7 @@ def render_issue(d, draft=False):
   <section><div class="sources"><b>How this issue was made</b>
     <p style="margin-top:8px">This issue was prepared with the help of AI and reviewed by the YouthStack team before it went out. Some mistakes could still be left in it. Every fact links to a source, so please open the links and check them yourself. Nothing here is financial or medical advice.</p></div></section>
 </main>
-<footer><div class="wrap"><a href="/newsletter/">All issues</a> · YouthStack Drop, issue {nn}</div></footer>
+<footer><div class="wrap"><a href="/newsletter/">All issues</a> · <a href="/guide/">Guide</a> · YouthStack Drop, issue {nn}</div></footer>
 </body></html>
 """
     return out
@@ -180,7 +180,7 @@ def render_archive(issues):
 <p><a href="https://discord.gg/MjGzgH5mXA">Join YouthStack on Discord</a></p>
 <p>YouthStack Drop is the community newsletter. A new issue comes out every three days, with free resources, inventions, market news and a short reading list. Issues are prepared with the help of AI, and sources are linked in each one so you can check them.</p></section>
 <section><div class="arch">{rows}</div></section></main>
-<footer><div class="wrap">New issue every three days. Prepared with the help of AI, sources linked in each issue.</div></footer>
+<footer><div class="wrap"><a href="/guide/">Guide</a> · New issue every three days. Prepared with the help of AI, sources linked in each issue.</div></footer>
 </body></html>
 """
     return out
