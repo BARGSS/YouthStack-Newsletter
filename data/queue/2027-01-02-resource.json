@@ -1,0 +1,20 @@
+{
+  "type": "resource",
+  "date": "2027-01-02",
+  "tag": "Course",
+  "title": "The Odin Project, a free full stack web development curriculum",
+  "summary": "The Odin Project is a free, open source curriculum for learning web development online. It is maintained by volunteers and the official page lists more than 1.9 million learners. You start with Foundations, then choose a Full Stack JavaScript path (7 courses) or a Full Stack Ruby on Rails path (8 courses).",
+  "facts": [
+    {"k": "Cost", "v": "Free. The project is funded by its community and asks for donations, but they are optional."},
+    {"k": "You get", "v": "A structured roadmap with projects along the way to build a portfolio, plus a Discord community where volunteers help with questions about the curriculum."},
+    {"k": "Catch", "v": "It is self paced reading and project work, with no certificate mentioned on the official pages and no job guarantee. The pages do not say how long each path takes."}
+  ],
+  "age": "Age: the official pages state no age limit.",
+  "url": "https://www.theodinproject.com/about",
+  "cta": "Open The Odin Project",
+  "takeaway": "If you want to build a web product yourself instead of hiring someone, this gives you a free order to learn things in, but you have to finish the projects on your own discipline.",
+  "sources": [
+    {"name": "The Odin Project, About (official)", "url": "https://www.theodinproject.com/about"},
+    {"name": "The Odin Project, Paths (official)", "url": "https://www.theodinproject.com/paths"}
+  ]
+}
